@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "JPY"
   },
-  "featureList": "トレード記録（最短3タップ）, 勝率・pips・プロフィットファクターの自動集計, カレンダー, 月次レポート, MT4/MT5の取引履歴の取り込み（レポート・CSV）, 「学ぶ」タブ（チャートの見方の解説。日本語・英語）, 成績カードのシェア, ロット計算機, 実績バッジ, ウィジェット, 生体認証のアプリロック, 時間帯・曜日・タグ・RR・資産推移の分析（PRO）",
+  "featureList": "トレード記録（最短3タップ）, 勝率・pips・プロフィットファクターの自動集計, カレンダー, 月次レポート, MT4/MT5の取引履歴の取り込み（レポート・CSV）, 「学ぶ」タブ（チャートの見方の解説。日本語・英語）, 成績カードのシェア, ロット計算機, 実績バッジ, ウィジェット, 生体認証のアプリロック, 時間帯・曜日・タグ・RR・資産推移の分析（PRO）, MT4/MT5以外のCSVの取り込み（列を選ぶ）, 取引しない日の記録, 金額を隠す表示",
   "description": "FXのトレード日記アプリ。最短3タップで記録でき、入力した内容から勝率・pips・プロフィットファクターを自動で集計します。トレード記録は端末内に暗号化して保存し（チャート画像を除く）、クラウド同期は行いません。基本機能は無料、詳しい分析などはPRO（有料・自動更新）です。"
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "MT4/MT5の取引履歴はどうやって取り込みますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "パソコンのMT4は「口座履歴」タブ、MT5は「履歴」タブで右クリックし、レポートを保存します（MT4は.htm、MT5は.html）。そのファイルをAirDrop・iCloud Drive・メールなどでスマホに送り、アプリの右上の「マイページ」→「設定」→「MT4/MT5 取引履歴インポート」から選びます。MT4/MT5形式のCSVも取り込めます。証券会社の形式によっては読み込めない場合があります。最新版のアプリが必要です。"
+        "text": "パソコンのMT4は「口座履歴」タブ、MT5は「履歴」タブで右クリックし、レポートを保存します（MT4は.htm、MT5は.html）。そのファイルをAirDrop・iCloud Drive・メールなどでスマホに送り、アプリの右上の「マイページ」→「取引履歴の取り込み」から選びます。CSVも取り込めます（MT4/MT5形式以外は、どの列が何かを選びます）。証券会社の形式によっては読み込めない場合があります。最新版のアプリが必要です。"
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "MT4/MT5以外の口座でも使えますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。手入力で記録でき、取り込んだ記録と同じように集計・分析できます。MT4/MT5のレポートやCSVを書き出せる口座なら、まとめて取り込むこともできます。"
+        "text": "はい。手入力で記録でき、取り込んだ記録と同じように集計・分析できます。MT4/MT5のレポートのほか、証券会社の取引履歴のCSVも、どの列が何かを選んでまとめて取り込めます。形式によっては読み込めない場合があります。"
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Android版はGoogle Playでクローズドテスト中です。テスターとして参加できます（ダウンロードは無料、PROは有料）。正式公開の時期は未定です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "プロップファームの評価中の口座にも使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "口座ごとに「1日の損失上限・最大ドローダウン・利益目標」を入れると、ホームに上限までの残りを出します（PRO）。記録した損益からの目安で、保有中の含み損や締めの時刻の違いは入りません（手数料・スワップは記録の仕方によって入らないことがあります）。必ず業者の画面で確かめてください。国・地域によっては、海外の会社との FX 取引やプロップファームの利用が法令で制限されています。お住まいの国の規制を確かめてください。"
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FXトレードログ</span></a>
     <nav aria-label="ページ内のメニュー">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Android版のテスターを募集しています</p>
-    <p>Google Play での正式公開に向けて、先に使っていただける方を募集しています。アプリは無料でダウンロードできます（PRO機能は有料・14日間の無料トライアルあり）。</p>
+    <p>Google Play での正式公開に向けて、先に使っていただける方を募集しています。アプリは無料でダウンロードできます（PRO機能は有料・7日間の無料トライアルあり）。</p>
     <ol>
       <li><a href="https://groups.google.com/g/fx-trade-journal-testers">テスター用の Google グループ</a>を開き、「グループに参加」を押す</li>
       <li><a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">テスト参加ページ</a>で「テスターになる」を押し、Google Play からインストール</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">無料</p>
         <h3>MT4/MT5の<wbr>取引履歴を取り込む</h3>
-        <p>パソコンのMT4/MT5で保存したレポート（HTML）やCSVから、まとめて取り込めます。<br>EAの設定や取引口座へのログインは要りません。</p>
+        <p>パソコンのMT4/MT5で保存したレポート（HTML）やCSVから、まとめて取り込めます。<br>EAの設定や取引口座へのログインは要りません。<br>MT4/MT5以外のCSVは、どの列が何かを選んで取り込めます（会社ごとの自動読み取りではありません）。</p>
 
         <ol class="mini-steps">
           <li>パソコンのMT4/MT5で取引履歴をレポートとして保存</li>
           <li>AirDrop・iCloud Drive・メールなどでスマホに送る</li>
-          <li>右上の「マイページ」→「設定」から、取り込むファイルを選ぶ</li>
+          <li>右上の「マイページ」→「取引履歴の取り込み」から、ファイルを選ぶ</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?ppid=a6a9a706-02b0-4e6d-9589-cf275924c11b&amp;pt=129108253&amp;ct=lp-mt4&amp;mt=8">MT4/MT5の取り込みを App Store で見る</a></p>
         <p class="note">MT4は「口座履歴」、MT5は「履歴」タブからレポートを保存します。ファイルが手元に無いときは、まず今日の1件を手で記録してみてください。最新版のアプリが必要です。証券会社の形式によっては読み込めない場合があります。MetaTrader、MT4、MT5 は MetaQuotes Software Corp. の商標です。本アプリは同社と提携・承認関係にありません。</p>
@@ -474,7 +482,7 @@
           <p><span class="plan-label">月額</span> <span class="plan-price">¥500</span></p>
           <p><span class="plan-label">年額</span> <span class="plan-price">¥3,980</span> <span class="plan-save">月額を12か月続けた場合（¥6,000）より約33%お得</span></p>
         </div>
-        <p>月額・年額とも、初回14日間の無料トライアル（どちらか一方のプランで1回限り）。</p>
+        <p>月額・年額とも、初回14日間の無料トライアル（どちらか一方のプランで1回限り）。<br>Google Play では無料期間は7日間です。</p>
       </div>
     </div>
     <p class="free-line">記録（口座1つ）・月次の集計・MT4/MT5の取り込み・カレンダー・ウィジェット・バックアップ・自分のルールは無料で使えます。<br>無料プランでも広告は表示しません。</p>
@@ -494,7 +502,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">価格（税込）</th><td>無料</td><td class="col-pro">月額¥500／年額¥3,980</td></tr>
-          <tr><th scope="row">無料トライアル</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">含まれない</span></td><td class="col-pro">初回14日間（1回限り）</td></tr>
+          <tr><th scope="row">無料トライアル</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">含まれない</span></td><td class="col-pro">初回14日間（1回限り）（Google Play は7日間）</td></tr>
           <tr><th scope="row">更新</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">含まれない</span></td><td class="col-pro">自動更新（解約するまで続く）</td></tr>
         </tbody>
       </table>
@@ -516,13 +524,13 @@
       </ul>
     </details>
     <p class="cancel-line">解約は iPhone の「設定」→ 自分の名前 →「サブスクリプション」から。<br>無料期間が終わる24時間前までに解約すれば、料金はかかりません。</p>
-    <p class="fineprint">価格は日本（¥・税込表示）の場合です。国・地域により異なります。月額・年額プランとも、初回14日間の無料期間が終わる24時間前まで（Google Play では終わる前まで）に解約すれば料金は発生しません（無料期間はいずれか一方のプランで1回限り）。無料期間が終わると、選んだプラン（月額¥500／年額¥3,980）が自動で課金されます。サブスクリプションは自動更新されます。App Store では期間終了の24時間前まで、Google Play では次回更新日の前までに解約すれば、次の期間の料金はかかりません。詳しくは<a href="terms.html">利用規約</a>・<a href="privacy-policy.html">プライバシーポリシー</a>をご確認ください。</p>
+    <p class="fineprint">価格は日本（¥・税込表示）の場合です。国・地域により異なります。月額・年額プランとも、初回14日間の無料期間が終わる24時間前まで（Google Play では終わる前まで）に解約すれば料金は発生しません（無料期間はいずれか一方のプランで1回限り）。Google Play では無料期間は7日間です。無料期間が終わると、選んだプラン（月額¥500／年額¥3,980）が自動で課金されます。サブスクリプションは自動更新されます。App Store では期間終了の24時間前まで、Google Play では次回更新日の前までに解約すれば、次の期間の料金はかかりません。詳しくは<a href="terms.html">利用規約</a>・<a href="privacy-policy.html">プライバシーポリシー</a>をご確認ください。</p>
     <p class="fineprint">2026年11月時点の内容です。機能の区分は変わることがあります。</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-ja&amp;mt=8">無料で始める</a>
     </div>
-    <p class="fineprint plan-how">PRO はアプリの中から、初回14日間の無料トライアル（1回限り）で始められます（有料・自動更新）。</p>
+    <p class="fineprint plan-how">PRO はアプリの中から、初回14日間の無料トライアル（1回限り）で始められます（有料・自動更新）。Google Play では無料期間は7日間です。</p>
   </div>
 </section>
 
@@ -545,11 +553,11 @@
       </details>
 <details class="faq-item">
         <summary>MT4/MT5の取引履歴はどうやって取り込みますか？</summary>
-        <div class="faq-a">パソコンのMT4は「口座履歴」タブ、MT5は「履歴」タブで右クリックし、レポートを保存します（MT4は.htm、MT5は.html）。そのファイルをAirDrop・iCloud Drive・メールなどでスマホに送り、アプリの右上の「マイページ」→「設定」→「MT4/MT5 取引履歴インポート」から選びます。MT4/MT5形式のCSVも取り込めます。証券会社の形式によっては読み込めない場合があります。最新版のアプリが必要です。</div>
+        <div class="faq-a">パソコンのMT4は「口座履歴」タブ、MT5は「履歴」タブで右クリックし、レポートを保存します（MT4は.htm、MT5は.html）。そのファイルをAirDrop・iCloud Drive・メールなどでスマホに送り、アプリの右上の「マイページ」→「取引履歴の取り込み」から選びます。CSVも取り込めます（MT4/MT5形式以外は、どの列が何かを選びます）。証券会社の形式によっては読み込めない場合があります。最新版のアプリが必要です。</div>
       </details>
 <details class="faq-item">
         <summary>MT4/MT5以外の口座でも使えますか？</summary>
-        <div class="faq-a">はい。手入力で記録でき、取り込んだ記録と同じように集計・分析できます。MT4/MT5のレポートやCSVを書き出せる口座なら、まとめて取り込むこともできます。</div>
+        <div class="faq-a">はい。手入力で記録でき、取り込んだ記録と同じように集計・分析できます。MT4/MT5のレポートのほか、証券会社の取引履歴のCSVも、どの列が何かを選んでまとめて取り込めます。形式によっては読み込めない場合があります。</div>
       </details>
 <details class="faq-item">
         <summary>サブスクリプションはいつでも解約できますか？</summary>
@@ -558,6 +566,10 @@
 <details class="faq-item">
         <summary>Android版はありますか？</summary>
         <div class="faq-a">Android版はGoogle Playでクローズドテスト中です。テスターとして参加できます（ダウンロードは無料、PROは有料）。正式公開の時期は未定です。</div>
+      </details>
+<details class="faq-item">
+        <summary>プロップファームの評価中の口座にも使えますか？</summary>
+        <div class="faq-a">口座ごとに「1日の損失上限・最大ドローダウン・利益目標」を入れると、ホームに上限までの残りを出します（PRO）。記録した損益からの目安で、保有中の含み損や締めの時刻の違いは入りません（手数料・スワップは記録の仕方によって入らないことがあります）。必ず業者の画面で確かめてください。国・地域によっては、海外の会社との FX 取引やプロップファームの利用が法令で制限されています。お住まいの国の規制を確かめてください。</div>
       </details>
 <details class="faq-item">
         <summary>投資助言はしてもらえますか？</summary>
@@ -601,12 +613,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FXトレードログ</span></p>
         <p class="foot-tag">スマホ・タブレットで完結するFXトレード日記。記録して、分析して、次の判断へ。</p>
       </div>
@@ -646,12 +658,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="App Storeで入手" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FXトレードログ</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-ja&amp;mt=8">App Storeで入手</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">テスターになる</a>

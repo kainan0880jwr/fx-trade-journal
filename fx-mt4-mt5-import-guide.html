@@ -151,12 +151,12 @@
   <div class="wrap nav-row">
     <a class="brand brand-link" href="index.html">
       <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"/>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"/>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"/>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
       </svg>
       FXトレードログ
     </a>
@@ -208,7 +208,7 @@
       <h2 id="first">まず知っておきたいこと</h2>
       <ul>
         <li><strong>保存はパソコン版で行います。</strong>スマホ版のMT4・MT5アプリには、取引履歴をファイルに保存する機能がありません。</li>
-        <li><strong>保存する形式はレポート（HTML）です。</strong>MT4は <code>.htm</code>、MT5は <code>.html</code> のファイルになります。証券会社のサイトから取れる取引履歴のCSVも読み込めます。</li>
+        <li><strong>保存する形式はレポート（HTML）です。</strong>MT4は <code>.htm</code>、MT5は <code>.html</code> のファイルになります。証券会社のサイトから取れる取引履歴のCSVも、どの列が何かを選んで読み込めます（形式によっては読み込めない場合があります）。</li>
         <li><strong>PDF・Excel（.xlsx）は読み込めません。</strong>MT5で「Excel」やPDFを選ぶと読み込めないので、HTMLで保存してください。</li>
         <li><strong>取り込みは無料です。</strong>ファイルの読み取りはiPhoneの中だけで行い、取引の内容を外に送りません。</li>
       </ul>
@@ -245,8 +245,8 @@
 
       <h2 id="import">アプリで取り込む</h2>
       <ol>
-        <li>「FXトレードログ」の設定で「MT4/MT5 取引履歴インポート」を押します（はじめて使うときは、最初の画面の「MT4/MT5の履歴を取り込む」からも進めます）。</li>
-        <li>送ったファイルを選びます。</li>
+        <li>「FXトレードログ」の右上の「マイページ」→「取引履歴の取り込み」を押し、「ファイルを選ぶ」へ進みます（設定からも選べます。はじめて使うときは、最初の画面の「取引履歴を取り込む」からも進めます）。</li>
+        <li>送ったファイルを選びます。MT4/MT5以外のCSVのときは、どの列が何かを合わせる画面が出るので、確かめてから取り込みます（一度合わせた並びは次回も使えます）。</li>
         <li>取り込んだ件数が表示されます。決済済みの取引が、通貨ペア・売買・ロット・レート・損益つきで記録に入ります。</li>
       </ol>
       <p>同じファイルを2回取り込んでも、取り込み済みの取引は自動で飛ばすので二重になりません。間違えたときは、設定の「直前の取り込みを取り消す」で元に戻せます。口座を複数使っている場合は、レポートの口座番号で取り込む口座を選びます（2つ目以降の口座はPRO）。</p>
@@ -260,7 +260,7 @@
           <tbody>
             <tr><td>「CSV・TXT、またはMT4/MT5のレポート（HTML）を選択してください」</td><td>PDF・Excel・画像を選んだ</td><td>MT4/MT5でHTMLのレポートを保存し直す</td></tr>
             <tr><td>「決済済みの取引の表が見つかりませんでした」</td><td>未決済のポジションや注文だけのレポート</td><td>MT4は「口座履歴」、MT5は「履歴」タブから保存する</td></tr>
-            <tr><td>「ファイルの文字コードを読み取れませんでした」</td><td>CSVがUTF-8以外（Shift-JISなど）で保存されている</td><td>Excelなら「CSV UTF-8」で保存し直す</td></tr>
+            <tr><td>「ファイルの文字コードを読み取れませんでした」</td><td>CSVがUTF-8・Shift_JIS以外（EUC-JPなど）で保存されている</td><td>Excelなら「CSV UTF-8」で保存し直す</td></tr>
             <tr><td>取引の時刻が数時間ずれる</td><td>MT4/MT5の時刻はブローカーのサーバー時刻</td><td>設定の「取り込み時刻の補正」で「自動（夏時間に追従）」か時間を指定する</td></tr>
             <tr><td>件数が少ない</td><td>決済していないポジションは取り込まない</td><td>決済したあとにもう一度取り込む（取り込み済みの分は飛ばされる）</td></tr>
           </tbody>
@@ -305,12 +305,12 @@
       <div>
         <div class="foot-brand">
           <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
-            <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
-            <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
-            <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
-            <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
-            <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+            <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"/>
+            <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"/>
+            <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"/>
+            <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
           </svg>
           FXトレードログ
         </div>

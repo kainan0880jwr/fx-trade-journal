@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "VND"
   },
-  "featureList": "Ghi lệnh với tối thiểu ba lần chạm, Tự động tính tỷ lệ thắng, pips và profit factor, Lịch, Báo cáo tháng, Nhập lịch sử MT4/MT5 (báo cáo hoặc CSV), Thẻ thống kê để chia sẻ, Máy tính khối lượng lệnh, Huy hiệu thành tích, Widget, Khóa ứng dụng sinh trắc học, Phân tích theo giờ, thẻ, risk-reward và vốn (PRO)",
+  "featureList": "Ghi lệnh với tối thiểu ba lần chạm, Tự động tính tỷ lệ thắng, pips và profit factor, Lịch, Báo cáo tháng, Nhập lịch sử MT4/MT5 (báo cáo hoặc CSV), Thẻ thống kê để chia sẻ, Máy tính khối lượng lệnh, Huy hiệu thành tích, Widget, Khóa ứng dụng sinh trắc học, Phân tích theo giờ, thẻ, risk-reward và vốn (PRO), Nhập CSV khác bằng cách chọn cột, Ngày không giao dịch, Ẩn số tiền",
   "description": "Ứng dụng nhật ký giao dịch forex. Ghi lệnh với tối thiểu 3 lần chạm; tỷ lệ thắng, pips và profit factor được tính từ dữ liệu bạn nhập. Nhật ký giao dịch được mã hóa và lưu trên thiết bị (trừ ảnh biểu đồ), không đồng bộ đám mây. Tính năng cơ bản miễn phí; phân tích chi tiết và hơn thế với PRO (gói đăng ký trả phí, tự động gia hạn)."
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "Làm sao để nhập lịch sử MT4/MT5?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trên máy tính, nhấp chuột phải vào tab Account History trong MT4 hoặc History trong MT5 và lưu báo cáo (.htm với MT4, .html với MT5). Gửi tệp sang điện thoại qua AirDrop, iCloud Drive hoặc email, rồi chọn trong ứng dụng tại \"Trang của tôi\" (góc trên bên phải) → \"Cài đặt\" → \"Nhập Lịch Sử Giao Dịch MT4/MT5\". Tệp CSV định dạng MT4/MT5 cũng nhập được. Định dạng của một số sàn có thể không đọc được. Cần phiên bản mới nhất của ứng dụng."
+        "text": "Trên máy tính, nhấp chuột phải vào tab Account History trong MT4 hoặc History trong MT5 và lưu báo cáo (.htm với MT4, .html với MT5). Gửi tệp sang điện thoại qua AirDrop, iCloud Drive hoặc email, rồi chọn trong ứng dụng tại \"Trang của tôi\" (góc trên bên phải) → \"Nhập lịch sử giao dịch\". Tệp CSV cũng nhập được (với định dạng khác MT4/MT5, bạn chọn các cột). Định dạng của một số sàn có thể không đọc được. Cần phiên bản mới nhất của ứng dụng."
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "Có dùng được với sàn không dùng MT4/MT5 không?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Có. Bạn có thể ghi lệnh bằng tay, và lệnh được phân tích giống như lệnh nhập từ báo cáo. Nếu sàn của bạn cho xuất báo cáo hoặc CSV MT4/MT5, bạn cũng có thể nhập lệnh hàng loạt."
+        "text": "Có. Bạn có thể ghi lệnh bằng tay, và lệnh được phân tích giống như lệnh nhập từ báo cáo. Ngoài báo cáo MT4/MT5, bạn có thể nhập hàng loạt tệp CSV lịch sử giao dịch của sàn bằng cách chọn mỗi cột là gì. Một số định dạng có thể không đọc được."
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Phiên bản Android đang thử nghiệm kín trên Google Play và bạn có thể tham gia làm tester (tải miễn phí; PRO trả phí). Chưa có ngày phát hành công khai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có thể dùng cho tài khoản thử thách của quỹ prop không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nhập giới hạn lỗ trong ngày, mức sụt giảm tối đa và mục tiêu lợi nhuận cho một tài khoản, Trang chủ sẽ hiện còn bao nhiêu dư địa (PRO). Đây là ước tính từ lãi/lỗ bạn ghi; không gồm vị thế đang mở và giờ chốt ngày của sàn; phí hoặc swap có thể thiếu tùy cách bạn ghi. Hãy luôn kiểm tra trên trang của sàn. Ở một số quốc gia, giao dịch forex với công ty nước ngoài hoặc dùng prop firm bị pháp luật hạn chế. Hãy kiểm tra quy định nơi bạn sống."
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></a>
     <nav aria-label="Menu trang">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Chúng tôi đang tìm người thử nghiệm bản Android</p>
-    <p>Trước khi phát hành chính thức trên Google Play, chúng tôi tìm người dùng thử ứng dụng trước. Ứng dụng tải về miễn phí (tính năng PRO có tính phí, dùng thử miễn phí 14 ngày).</p>
+    <p>Trước khi phát hành chính thức trên Google Play, chúng tôi tìm người dùng thử ứng dụng trước. Ứng dụng tải về miễn phí (tính năng PRO có tính phí, dùng thử miễn phí 7 ngày).</p>
     <ol>
       <li>Mở <a href="https://groups.google.com/g/fx-trade-journal-testers">Google Group dành cho người thử nghiệm</a> và chạm “Tham gia nhóm”</li>
       <li>Tại <a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">trang tham gia thử nghiệm</a>, chạm “Trở thành người thử nghiệm” rồi cài đặt từ Google Play</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">Miễn phí</p>
         <h3>Nhập lịch sử MT4/MT5</h3>
-        <p>Nhập lệnh hàng loạt từ báo cáo (HTML) hoặc CSV lưu trong MT4/MT5 trên máy tính. Không cần cài EA hay đăng nhập tài khoản môi giới.</p>
+        <p>Nhập lệnh hàng loạt từ báo cáo (HTML) hoặc CSV lưu trong MT4/MT5 trên máy tính. Không cần cài EA hay đăng nhập tài khoản môi giới. CSV của sàn khác cũng được: bạn chọn mỗi cột là gì (không tự nhận diện theo từng sàn).</p>
 
         <ol class="mini-steps">
           <li>Lưu lịch sử giao dịch thành báo cáo trong MT4/MT5 trên máy tính</li>
           <li>Gửi sang điện thoại qua AirDrop, iCloud Drive hoặc email</li>
-          <li>Chạm &quot;Trang của tôi&quot; (góc trên bên phải) → &quot;Cài đặt&quot;, rồi chọn tệp</li>
+          <li>Chạm &quot;Trang của tôi&quot; (góc trên bên phải) → &quot;Nhập lịch sử giao dịch&quot;, rồi chọn tệp</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Xem tính năng nhập MT4/MT5 trên App Store</a></p>
         <p class="note">Dùng tab Account History trong MT4 hoặc tab History trong MT5 để lưu báo cáo. Chưa có tệp? Hãy thử ghi tay lệnh hôm nay trước. Cần phiên bản mới nhất của ứng dụng. Định dạng của một số sàn có thể không đọc được. MetaTrader, MT4 và MT5 là nhãn hiệu của MetaQuotes Software Corp. Ứng dụng này không liên kết với và không được MetaQuotes xác nhận.</p>
@@ -460,7 +468,7 @@
           <p><span class="plan-label">Theo tháng</span> <span class="plan-price">Giá nội địa trên App Store</span></p>
           <p><span class="plan-label">Theo năm</span> <span class="plan-price">Giá nội địa trên App Store</span> <span class="plan-save">Rẻ hơn trả theo tháng trong cả năm</span></p>
         </div>
-        <p>Cả hai gói đều bắt đầu bằng 14 ngày dùng thử miễn phí (mỗi người một lần, cho một trong hai gói).</p>
+        <p>Cả hai gói đều bắt đầu bằng 14 ngày dùng thử miễn phí (mỗi người một lần, cho một trong hai gói). Trên Google Play, dùng thử miễn phí là 7 ngày.</p>
       </div>
     </div>
     <p class="free-line">Ghi lệnh (một tài khoản), thống kê tháng, nhập MT4/MT5, lịch, widget, sao lưu và quy tắc của riêng bạn đều miễn phí. Gói miễn phí cũng không có quảng cáo.</p>
@@ -480,7 +488,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">Giá</th><td>Miễn phí</td><td class="col-pro">Theo tháng hoặc năm, bằng đồng tiền của bạn trên App Store</td></tr>
-          <tr><th scope="row">Dùng thử miễn phí</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Không có</span></td><td class="col-pro">14 ngày (mỗi người một lần)</td></tr>
+          <tr><th scope="row">Dùng thử miễn phí</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Không có</span></td><td class="col-pro">14 ngày (mỗi người một lần) (7 ngày trên Google Play)</td></tr>
           <tr><th scope="row">Gia hạn</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Không có</span></td><td class="col-pro">Tự động gia hạn cho đến khi bạn hủy</td></tr>
         </tbody>
       </table>
@@ -501,13 +509,13 @@
       </ul>
     </details>
     <p class="cancel-line">Hủy trong Cài đặt iPhone → tên của bạn → Gói đăng ký. Nếu hủy ít nhất 24 giờ trước khi hết thời gian dùng thử, bạn sẽ không bị tính phí.</p>
-    <p class="fineprint">Giá được hiển thị bằng nội tệ của bạn trên App Store và khác nhau tùy theo quốc gia/khu vực. Cả gói tháng và gói năm đều bắt đầu bằng 14 ngày dùng thử miễn phí (mỗi người một lần, cho một trong hai gói); nếu hủy ít nhất 24 giờ trước khi hết dùng thử (trên Google Play, trước khi hết), bạn sẽ không bị tính phí. Sau khi dùng thử kết thúc, bạn sẽ tự động bị tính phí cho gói đã chọn. Gói đăng ký sẽ tự động gia hạn. Nếu bạn hủy chậm nhất 24 giờ trước khi kỳ kết thúc trên App Store, hoặc trước ngày gia hạn tiếp theo trên Google Play, bạn sẽ không bị tính phí cho kỳ tiếp theo. Xem <a href="terms-vi.html">Điều khoản sử dụng</a> và <a href="privacy-policy-vi.html">Chính sách bảo mật</a> để biết thêm chi tiết.</p>
+    <p class="fineprint">Giá được hiển thị bằng nội tệ của bạn trên App Store và khác nhau tùy theo quốc gia/khu vực. Cả gói tháng và gói năm đều bắt đầu bằng 14 ngày dùng thử miễn phí (mỗi người một lần, cho một trong hai gói); nếu hủy ít nhất 24 giờ trước khi hết dùng thử (trên Google Play, trước khi hết), bạn sẽ không bị tính phí. Trên Google Play, dùng thử miễn phí là 7 ngày. Sau khi dùng thử kết thúc, bạn sẽ tự động bị tính phí cho gói đã chọn. Gói đăng ký sẽ tự động gia hạn. Nếu bạn hủy chậm nhất 24 giờ trước khi kỳ kết thúc trên App Store, hoặc trước ngày gia hạn tiếp theo trên Google Play, bạn sẽ không bị tính phí cho kỳ tiếp theo. Xem <a href="terms-vi.html">Điều khoản sử dụng</a> và <a href="privacy-policy-vi.html">Chính sách bảo mật</a> để biết thêm chi tiết.</p>
     <p class="fineprint">Thông tin tháng 11/2026. Tính năng miễn phí hoặc PRO có thể thay đổi.</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Bắt đầu miễn phí</a>
     </div>
-    <p class="fineprint plan-how">PRO bắt đầu ngay trong ứng dụng với 14 ngày dùng thử miễn phí (mỗi người một lần; trả phí, tự động gia hạn).</p>
+    <p class="fineprint plan-how">PRO bắt đầu ngay trong ứng dụng với 14 ngày dùng thử miễn phí (mỗi người một lần; trả phí, tự động gia hạn). Trên Google Play, dùng thử miễn phí là 7 ngày.</p>
   </div>
 </section>
 
@@ -530,11 +538,11 @@
       </details>
 <details class="faq-item">
         <summary>Làm sao để nhập lịch sử MT4/MT5?</summary>
-        <div class="faq-a">Trên máy tính, nhấp chuột phải vào tab Account History trong MT4 hoặc History trong MT5 và lưu báo cáo (.htm với MT4, .html với MT5). Gửi tệp sang điện thoại qua AirDrop, iCloud Drive hoặc email, rồi chọn trong ứng dụng tại &quot;Trang của tôi&quot; (góc trên bên phải) → &quot;Cài đặt&quot; → &quot;Nhập Lịch Sử Giao Dịch MT4/MT5&quot;. Tệp CSV định dạng MT4/MT5 cũng nhập được. Định dạng của một số sàn có thể không đọc được. Cần phiên bản mới nhất của ứng dụng.</div>
+        <div class="faq-a">Trên máy tính, nhấp chuột phải vào tab Account History trong MT4 hoặc History trong MT5 và lưu báo cáo (.htm với MT4, .html với MT5). Gửi tệp sang điện thoại qua AirDrop, iCloud Drive hoặc email, rồi chọn trong ứng dụng tại &quot;Trang của tôi&quot; (góc trên bên phải) → &quot;Nhập lịch sử giao dịch&quot;. Tệp CSV cũng nhập được (với định dạng khác MT4/MT5, bạn chọn các cột). Định dạng của một số sàn có thể không đọc được. Cần phiên bản mới nhất của ứng dụng.</div>
       </details>
 <details class="faq-item">
         <summary>Có dùng được với sàn không dùng MT4/MT5 không?</summary>
-        <div class="faq-a">Có. Bạn có thể ghi lệnh bằng tay, và lệnh được phân tích giống như lệnh nhập từ báo cáo. Nếu sàn của bạn cho xuất báo cáo hoặc CSV MT4/MT5, bạn cũng có thể nhập lệnh hàng loạt.</div>
+        <div class="faq-a">Có. Bạn có thể ghi lệnh bằng tay, và lệnh được phân tích giống như lệnh nhập từ báo cáo. Ngoài báo cáo MT4/MT5, bạn có thể nhập hàng loạt tệp CSV lịch sử giao dịch của sàn bằng cách chọn mỗi cột là gì. Một số định dạng có thể không đọc được.</div>
       </details>
 <details class="faq-item">
         <summary>Tôi có thể hủy đăng ký bất cứ lúc nào không?</summary>
@@ -543,6 +551,10 @@
 <details class="faq-item">
         <summary>Có phiên bản Android không?</summary>
         <div class="faq-a">Phiên bản Android đang thử nghiệm kín trên Google Play và bạn có thể tham gia làm tester (tải miễn phí; PRO trả phí). Chưa có ngày phát hành công khai.</div>
+      </details>
+<details class="faq-item">
+        <summary>Tôi có thể dùng cho tài khoản thử thách của quỹ prop không?</summary>
+        <div class="faq-a">Nhập giới hạn lỗ trong ngày, mức sụt giảm tối đa và mục tiêu lợi nhuận cho một tài khoản, Trang chủ sẽ hiện còn bao nhiêu dư địa (PRO). Đây là ước tính từ lãi/lỗ bạn ghi; không gồm vị thế đang mở và giờ chốt ngày của sàn; phí hoặc swap có thể thiếu tùy cách bạn ghi. Hãy luôn kiểm tra trên trang của sàn. Ở một số quốc gia, giao dịch forex với công ty nước ngoài hoặc dùng prop firm bị pháp luật hạn chế. Hãy kiểm tra quy định nơi bạn sống.</div>
       </details>
 <details class="faq-item">
         <summary>Ứng dụng có đưa ra lời khuyên đầu tư không?</summary>
@@ -586,12 +598,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></p>
         <p class="foot-tag">Một nhật ký giao dịch hoạt động hoàn toàn trên điện thoại hoặc máy tính bảng của bạn. Ghi lại, phân tích và xem dữ liệu của bạn cho thấy điều gì.</p>
       </div>
@@ -631,12 +643,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="Tải về trên App Store" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Tải ứng dụng</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">Làm tester</a>

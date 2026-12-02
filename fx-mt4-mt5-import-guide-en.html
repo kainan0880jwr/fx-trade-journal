@@ -151,12 +151,12 @@
   <div class="wrap nav-row">
     <a class="brand brand-link" href="index-en.html">
       <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"/>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"/>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"/>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
       </svg>
       FX Trade Journal
     </a>
@@ -245,8 +245,8 @@
 
       <h2 id="import">Importing it into the app</h2>
       <ol>
-        <li>In FX Trade Journal, open Settings and tap “MT4/MT5 Trade History Import” (on first launch you can also choose “Import MT4/MT5 history” on the welcome screen).</li>
-        <li>Choose the file you sent.</li>
+        <li>In FX Trade Journal, tap My Page (top right) → “Import trade history”, then “Choose file” (it is also in Settings; on first launch you can choose “Import your trade history” on the welcome screen).</li>
+        <li>Choose the file you sent. For CSV files other than MT4/MT5, a screen asks which column is which; check it and import (the matching is remembered for next time).</li>
         <li>The app shows how many trades were imported. Closed trades are added with pair, direction, lot size, prices and P/L.</li>
       </ol>
       <p>Importing the same file twice won't create duplicates — trades already imported are skipped. If you import the wrong file, “Undo last import” in Settings removes it. If you use more than one account, the app uses the account number in the report to pick the account (a second account and beyond is PRO).</p>
@@ -260,7 +260,7 @@
           <tbody>
             <tr><td>“Please select a CSV or TXT file, or an MT4/MT5 report (HTML)”</td><td>A PDF, Excel file or image was chosen</td><td>Save an HTML report from MT4/MT5 again</td></tr>
             <tr><td>“No closed-trade table was found in this report”</td><td>The report only has open positions or orders</td><td>Save from Account History (MT4) or the History tab (MT5)</td></tr>
-            <tr><td>“Could not read the file encoding”</td><td>The CSV was saved in an encoding other than UTF-8</td><td>In Excel, save as “CSV UTF-8”</td></tr>
+            <tr><td>“Could not read the file encoding”</td><td>The CSV was saved in an encoding other than UTF-8 or Shift_JIS</td><td>In Excel, save as “CSV UTF-8”</td></tr>
             <tr><td>Trade times are off by a few hours</td><td>MT4/MT5 times are your broker's server time</td><td>Set “Import time adjustment” in Settings to “Auto (follows DST)” or a fixed number of hours</td></tr>
             <tr><td>Fewer trades than expected</td><td>Open positions are not imported</td><td>Import again after closing them (trades already imported are skipped)</td></tr>
           </tbody>
@@ -305,12 +305,12 @@
       <div>
         <div class="foot-brand">
           <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
-            <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
-            <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
-            <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
-            <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
-            <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+            <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"/>
+            <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"/>
+            <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"/>
+            <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
           </svg>
           FX Trade Journal
         </div>

@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "IDR"
   },
-  "featureList": "Pencatatan trade paling cepat dalam tiga ketukan, Win rate, pips, dan profit factor otomatis, Kalender, Laporan bulanan, Impor riwayat MT4/MT5 (laporan atau CSV), Kartu statistik untuk dibagikan, Kalkulator ukuran posisi, Lencana pencapaian, Widget, Kunci aplikasi biometrik, Analisis per jam, tag, risk-reward, dan ekuitas (PRO)",
+  "featureList": "Pencatatan trade paling cepat dalam tiga ketukan, Win rate, pips, dan profit factor otomatis, Kalender, Laporan bulanan, Impor riwayat MT4/MT5 (laporan atau CSV), Kartu statistik untuk dibagikan, Kalkulator ukuran posisi, Lencana pencapaian, Widget, Kunci aplikasi biometrik, Analisis per jam, tag, risk-reward, dan ekuitas (PRO), Impor CSV lain dengan memilih kolom, Hari tanpa trading, Sembunyikan nominal",
   "description": "Aplikasi jurnal trading forex. Catat trade paling cepat dalam 3 ketukan; win rate, pips, dan profit factor dihitung dari yang Anda isi. Catatan trade dienkripsi dan disimpan di perangkat (kecuali gambar chart), tanpa sinkronisasi cloud. Fitur dasar gratis; analisis rinci dan lainnya di PRO (langganan berbayar yang diperpanjang otomatis)."
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "Bagaimana cara mengimpor riwayat MT4/MT5?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Di komputer, klik kanan tab Account History di MT4 atau History di MT5 lalu simpan laporan (.htm di MT4, .html di MT5). Kirim file ke ponsel lewat AirDrop, iCloud Drive, atau email, lalu pilih di aplikasi melalui \"Halaman saya\" (kanan atas) → \"Pengaturan\" → \"Impor Riwayat Trade MT4/MT5\". CSV berformat MT4/MT5 juga bisa diimpor. Format sebagian broker mungkin tidak dapat dibaca. Memerlukan versi terbaru aplikasi."
+        "text": "Di komputer, klik kanan tab Account History di MT4 atau History di MT5 lalu simpan laporan (.htm di MT4, .html di MT5). Kirim file ke ponsel lewat AirDrop, iCloud Drive, atau email, lalu pilih di aplikasi melalui \"Halaman saya\" (kanan atas) → \"Impor riwayat trade\". CSV juga bisa diimpor (untuk format selain MT4/MT5, Anda memilih kolomnya). Format sebagian broker mungkin tidak dapat dibaca. Memerlukan versi terbaru aplikasi."
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "Bisakah dipakai dengan broker selain MT4/MT5?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bisa. Anda bisa mencatat trade secara manual, dan hasilnya dianalisis sama seperti trade yang diimpor. Jika broker Anda bisa mengekspor laporan atau CSV MT4/MT5, Anda juga bisa mengimpor trade sekaligus."
+        "text": "Bisa. Anda bisa mencatat trade secara manual, dan hasilnya dianalisis sama seperti trade yang diimpor. Selain laporan MT4/MT5, Anda bisa mengimpor sekaligus CSV riwayat trade dari broker dengan memilih arti setiap kolom. Sebagian format mungkin tidak dapat dibaca."
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Versi Android sedang dalam uji tertutup di Google Play, dan Anda bisa ikut sebagai penguji (unduh gratis; PRO berbayar). Tanggal rilis publik belum ditentukan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bisakah dipakai untuk akun tantangan prop firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Masukkan batas rugi harian, drawdown maksimum, dan target profit untuk sebuah akun, lalu Beranda menampilkan sisa ruang (PRO). Ini perkiraan dari laba/rugi yang Anda catat; posisi terbuka dan jam tutup harian broker tidak termasuk, dan biaya atau swap bisa tidak tercakup tergantung cara Anda mencatat. Selalu periksa di dasbor broker Anda. Di beberapa negara, trading forex dengan perusahaan luar negeri atau memakai prop firm dibatasi oleh hukum. Periksa aturan di negara Anda."
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></a>
     <nav aria-label="Menu halaman">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Kami mencari penguji versi Android</p>
-    <p>Sebelum rilis resmi di Google Play, kami mencari orang yang mau mencoba aplikasi lebih dulu. Aplikasi gratis diunduh (fitur PRO berbayar, dengan uji coba gratis 14 hari).</p>
+    <p>Sebelum rilis resmi di Google Play, kami mencari orang yang mau mencoba aplikasi lebih dulu. Aplikasi gratis diunduh (fitur PRO berbayar, dengan uji coba gratis 7 hari).</p>
     <ol>
       <li>Buka <a href="https://groups.google.com/g/fx-trade-journal-testers">Google Grup untuk penguji</a> lalu ketuk “Gabung ke grup”</li>
       <li>Di <a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">halaman ikut serta pengujian</a>, ketuk “Jadi penguji” lalu instal dari Google Play</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">Gratis</p>
         <h3>Impor riwayat MT4/MT5</h3>
-        <p>Impor trade sekaligus dari laporan (HTML) atau CSV yang disimpan di MT4/MT5 di komputer. Tanpa memasang EA dan tanpa login ke broker.</p>
+        <p>Impor trade sekaligus dari laporan (HTML) atau CSV yang disimpan di MT4/MT5 di komputer. Tanpa memasang EA dan tanpa login ke broker. CSV dari broker lain juga bisa: Anda memilih arti setiap kolom (tidak dikenali otomatis per broker).</p>
 
         <ol class="mini-steps">
           <li>Simpan riwayat trade sebagai laporan di MT4/MT5 di komputer</li>
           <li>Kirim ke ponsel lewat AirDrop, iCloud Drive, atau email</li>
-          <li>Ketuk &quot;Halaman saya&quot; (kanan atas) → &quot;Pengaturan&quot;, lalu pilih file</li>
+          <li>Ketuk &quot;Halaman saya&quot; (kanan atas) → &quot;Impor riwayat trade&quot;, lalu pilih file</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Lihat impor MT4/MT5 di App Store</a></p>
         <p class="note">Di MT4 gunakan tab Account History, di MT5 tab History, untuk menyimpan laporan. Belum punya file? Coba catat trade hari ini secara manual dulu. Memerlukan versi terbaru aplikasi. Format sebagian broker mungkin tidak dapat dibaca. MetaTrader, MT4, dan MT5 adalah merek dagang MetaQuotes Software Corp. Aplikasi ini tidak berafiliasi dengan atau didukung oleh MetaQuotes.</p>
@@ -460,7 +468,7 @@
           <p><span class="plan-label">Bulanan</span> <span class="plan-price">Harga lokal di App Store</span></p>
           <p><span class="plan-label">Tahunan</span> <span class="plan-price">Harga lokal di App Store</span> <span class="plan-save">Lebih murah daripada membayar bulanan selama setahun</span></p>
         </div>
-        <p>Kedua paket diawali uji coba gratis 14 hari (sekali per orang, untuk salah satu paket).</p>
+        <p>Kedua paket diawali uji coba gratis 14 hari (sekali per orang, untuk salah satu paket). Di Google Play, uji coba gratisnya 7 hari.</p>
       </div>
     </div>
     <p class="free-line">Pencatatan (satu akun), statistik bulanan, impor MT4/MT5, kalender, widget, cadangan, dan aturan Anda sendiri bisa dipakai gratis. Paket gratis pun tanpa iklan.</p>
@@ -480,7 +488,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">Harga</th><td>Gratis</td><td class="col-pro">Bulanan atau tahunan, dalam mata uang Anda di App Store</td></tr>
-          <tr><th scope="row">Uji coba gratis</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Tidak termasuk</span></td><td class="col-pro">14 hari (sekali per orang)</td></tr>
+          <tr><th scope="row">Uji coba gratis</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Tidak termasuk</span></td><td class="col-pro">14 hari (sekali per orang) (7 hari di Google Play)</td></tr>
           <tr><th scope="row">Perpanjangan</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Tidak termasuk</span></td><td class="col-pro">Diperpanjang otomatis sampai Anda membatalkan</td></tr>
         </tbody>
       </table>
@@ -501,13 +509,13 @@
       </ul>
     </details>
     <p class="cancel-line">Batalkan di Pengaturan iPhone → nama Anda → Langganan. Jika dibatalkan paling lambat 24 jam sebelum uji coba gratis berakhir, Anda tidak akan ditagih.</p>
-    <p class="fineprint">Harga ditampilkan dalam mata uang lokal Anda di App Store dan berbeda tergantung negara/wilayah. Paket bulanan dan tahunan diawali uji coba gratis 14 hari (sekali per orang, pada salah satu paket); jika Anda membatalkan paling lambat 24 jam sebelum uji coba berakhir (di Google Play, sebelum berakhir), Anda tidak akan dikenakan biaya. Setelah uji coba berakhir, Anda akan otomatis dikenakan biaya untuk paket yang dipilih. Langganan diperpanjang otomatis. Jika Anda membatalkan paling lambat 24 jam sebelum periode berakhir di App Store, atau sebelum tanggal perpanjangan berikutnya di Google Play, periode berikutnya tidak akan ditagih. Lihat <a href="terms-id.html">Ketentuan Layanan</a> dan <a href="privacy-policy-id.html">Kebijakan Privasi</a> kami untuk detailnya.</p>
+    <p class="fineprint">Harga ditampilkan dalam mata uang lokal Anda di App Store dan berbeda tergantung negara/wilayah. Paket bulanan dan tahunan diawali uji coba gratis 14 hari (sekali per orang, pada salah satu paket); jika Anda membatalkan paling lambat 24 jam sebelum uji coba berakhir (di Google Play, sebelum berakhir), Anda tidak akan dikenakan biaya. Di Google Play, uji coba gratisnya 7 hari. Setelah uji coba berakhir, Anda akan otomatis dikenakan biaya untuk paket yang dipilih. Langganan diperpanjang otomatis. Jika Anda membatalkan paling lambat 24 jam sebelum periode berakhir di App Store, atau sebelum tanggal perpanjangan berikutnya di Google Play, periode berikutnya tidak akan ditagih. Lihat <a href="terms-id.html">Ketentuan Layanan</a> dan <a href="privacy-policy-id.html">Kebijakan Privasi</a> kami untuk detailnya.</p>
     <p class="fineprint">Per November 2026. Fitur gratis atau PRO dapat berubah.</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Mulai gratis</a>
     </div>
-    <p class="fineprint plan-how">PRO dimulai dari dalam aplikasi dengan uji coba gratis 14 hari (sekali per orang; berbayar, diperpanjang otomatis).</p>
+    <p class="fineprint plan-how">PRO dimulai dari dalam aplikasi dengan uji coba gratis 14 hari (sekali per orang; berbayar, diperpanjang otomatis). Di Google Play, uji coba gratisnya 7 hari.</p>
   </div>
 </section>
 
@@ -530,11 +538,11 @@
       </details>
 <details class="faq-item">
         <summary>Bagaimana cara mengimpor riwayat MT4/MT5?</summary>
-        <div class="faq-a">Di komputer, klik kanan tab Account History di MT4 atau History di MT5 lalu simpan laporan (.htm di MT4, .html di MT5). Kirim file ke ponsel lewat AirDrop, iCloud Drive, atau email, lalu pilih di aplikasi melalui &quot;Halaman saya&quot; (kanan atas) → &quot;Pengaturan&quot; → &quot;Impor Riwayat Trade MT4/MT5&quot;. CSV berformat MT4/MT5 juga bisa diimpor. Format sebagian broker mungkin tidak dapat dibaca. Memerlukan versi terbaru aplikasi.</div>
+        <div class="faq-a">Di komputer, klik kanan tab Account History di MT4 atau History di MT5 lalu simpan laporan (.htm di MT4, .html di MT5). Kirim file ke ponsel lewat AirDrop, iCloud Drive, atau email, lalu pilih di aplikasi melalui &quot;Halaman saya&quot; (kanan atas) → &quot;Impor riwayat trade&quot;. CSV juga bisa diimpor (untuk format selain MT4/MT5, Anda memilih kolomnya). Format sebagian broker mungkin tidak dapat dibaca. Memerlukan versi terbaru aplikasi.</div>
       </details>
 <details class="faq-item">
         <summary>Bisakah dipakai dengan broker selain MT4/MT5?</summary>
-        <div class="faq-a">Bisa. Anda bisa mencatat trade secara manual, dan hasilnya dianalisis sama seperti trade yang diimpor. Jika broker Anda bisa mengekspor laporan atau CSV MT4/MT5, Anda juga bisa mengimpor trade sekaligus.</div>
+        <div class="faq-a">Bisa. Anda bisa mencatat trade secara manual, dan hasilnya dianalisis sama seperti trade yang diimpor. Selain laporan MT4/MT5, Anda bisa mengimpor sekaligus CSV riwayat trade dari broker dengan memilih arti setiap kolom. Sebagian format mungkin tidak dapat dibaca.</div>
       </details>
 <details class="faq-item">
         <summary>Bisakah saya membatalkan langganan kapan saja?</summary>
@@ -543,6 +551,10 @@
 <details class="faq-item">
         <summary>Apakah ada versi Android?</summary>
         <div class="faq-a">Versi Android sedang dalam uji tertutup di Google Play, dan Anda bisa ikut sebagai penguji (unduh gratis; PRO berbayar). Tanggal rilis publik belum ditentukan.</div>
+      </details>
+<details class="faq-item">
+        <summary>Bisakah dipakai untuk akun tantangan prop firm?</summary>
+        <div class="faq-a">Masukkan batas rugi harian, drawdown maksimum, dan target profit untuk sebuah akun, lalu Beranda menampilkan sisa ruang (PRO). Ini perkiraan dari laba/rugi yang Anda catat; posisi terbuka dan jam tutup harian broker tidak termasuk, dan biaya atau swap bisa tidak tercakup tergantung cara Anda mencatat. Selalu periksa di dasbor broker Anda. Di beberapa negara, trading forex dengan perusahaan luar negeri atau memakai prop firm dibatasi oleh hukum. Periksa aturan di negara Anda.</div>
       </details>
 <details class="faq-item">
         <summary>Apakah aplikasi ini memberikan saran investasi?</summary>
@@ -586,12 +598,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></p>
         <p class="foot-tag">Jurnal trading yang berjalan sepenuhnya di ponsel atau tablet Anda. Catat, analisis, dan lihat apa yang ditunjukkan data Anda.</p>
       </div>
@@ -631,12 +643,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="Unduh di App Store" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Unduh aplikasi</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">Jadi penguji</a>

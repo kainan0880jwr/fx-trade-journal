@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "USD"
   },
-  "featureList": "Trades ab drei Tipps erfassen, Automatische Trefferquote, Pips und Profitfaktor, Kalender, Monatsberichte, Import des MT4/MT5-Verlaufs (Bericht oder CSV), Teilbare Statistik-Karten, Positionsgrößenrechner, Erfolgsabzeichen, Widgets, Biometrische App-Sperre, Analyse nach Uhrzeit, Tags, Chance-Risiko und Kapitalkurve (PRO)",
+  "featureList": "Trades ab drei Tipps erfassen, Automatische Trefferquote, Pips und Profitfaktor, Kalender, Monatsberichte, Import des MT4/MT5-Verlaufs (Bericht oder CSV), Teilbare Statistik-Karten, Positionsgrößenrechner, Erfolgsabzeichen, Widgets, Biometrische App-Sperre, Analyse nach Uhrzeit, Tags, Chance-Risiko und Kapitalkurve (PRO), Import anderer CSV-Dateien mit Spaltenauswahl, Tage ohne Trade, Beträge ausblenden",
   "description": "Eine Trading-Tagebuch-App für Forex. Trades ab 3 Tipps erfassen; Trefferquote, Pips und Profitfaktor werden aus deinen Eingaben berechnet. Trade-Daten werden verschlüsselt auf dem Gerät gespeichert (außer Chartbildern), ohne Cloud-Synchronisierung. Grundfunktionen kostenlos, detaillierte Analysen u. a. in PRO (kostenpflichtiges, sich automatisch verlängerndes Abo)."
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "Wie importiere ich meinen MT4/MT5-Verlauf?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Am Computer in MT4 mit der rechten Maustaste auf den Reiter „Kontoverlauf“ bzw. in MT5 auf „Verlauf“ klicken und einen Bericht speichern (.htm in MT4, .html in MT5). Die Datei per AirDrop, iCloud Drive oder E-Mail aufs Handy schicken und in der App unter „Mein Bereich“ (oben rechts) → „Einstellungen“ → „MT4/MT5-Handelsverlauf importieren“ auswählen. CSV-Dateien im MT4/MT5-Format lassen sich ebenfalls importieren. Manche Broker-Formate lassen sich eventuell nicht lesen. Die neueste Version der App ist erforderlich."
+        "text": "Am Computer in MT4 mit der rechten Maustaste auf den Reiter „Kontoverlauf“ bzw. in MT5 auf „Verlauf“ klicken und einen Bericht speichern (.htm in MT4, .html in MT5). Die Datei per AirDrop, iCloud Drive oder E-Mail aufs Handy schicken und in der App unter „Mein Bereich“ (oben rechts) → „Handelsverlauf importieren“ auswählen. CSV-Dateien lassen sich ebenfalls importieren (bei anderen Formaten als MT4/MT5 legst du die Spalten fest). Manche Broker-Formate lassen sich eventuell nicht lesen. Die neueste Version der App ist erforderlich."
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "Kann ich die App mit Brokern ohne MT4/MT5 nutzen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Du kannst Trades manuell erfassen; sie werden genauso ausgewertet wie importierte. Wenn dein Broker einen MT4/MT5-Bericht oder eine CSV exportieren kann, kannst du deine Trades auch gesammelt importieren."
+        "text": "Ja. Du kannst Trades manuell erfassen; sie werden genauso ausgewertet wie importierte. Neben MT4/MT5-Berichten kannst du auch eine CSV mit dem Handelsverlauf deines Brokers gesammelt importieren, indem du festlegst, was jede Spalte ist. Manche Formate lassen sich eventuell nicht lesen."
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Die Android-Version befindet sich bei Google Play im geschlossenen Test, an dem du als Tester teilnehmen kannst (kostenloser Download, PRO ist kostenpflichtig). Ein Termin für die öffentliche Veröffentlichung steht noch nicht fest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich die App für ein Prop-Firm-Challenge-Konto nutzen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gib für ein Konto ein Tagesverlustlimit, einen maximalen Drawdown und ein Gewinnziel ein; die Startseite zeigt dann den verbleibenden Spielraum (PRO). Das ist eine Schätzung aus deinem erfassten G/V; offene Positionen und der Tagesschluss des Brokers sind nicht enthalten; Gebühren oder Swaps fehlen je nach Erfassung eventuell. Prüfe immer die Angaben deines Brokers. In manchen Ländern ist der Devisenhandel mit ausländischen Firmen oder die Nutzung von Prop-Firmen gesetzlich eingeschränkt. Prüfe die Regeln in deinem Land."
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></a>
     <nav aria-label="Seitenmenü">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Wir suchen Tester für die Android-Version</p>
-    <p>Vor dem offiziellen Start bei Google Play suchen wir Personen, die die App vorab ausprobieren. Die App ist kostenlos (PRO-Funktionen sind kostenpflichtig, mit 14 Tagen kostenloser Testphase).</p>
+    <p>Vor dem offiziellen Start bei Google Play suchen wir Personen, die die App vorab ausprobieren. Die App ist kostenlos (PRO-Funktionen sind kostenpflichtig, mit 7 Tagen kostenloser Testphase).</p>
     <ol>
       <li>Öffne die <a href="https://groups.google.com/g/fx-trade-journal-testers">Google-Gruppe für Tester</a> und tippe auf „Gruppe beitreten“</li>
       <li>Tippe auf der <a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">Testseite</a> auf „Tester werden“ und installiere die App über Google Play</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">Kostenlos</p>
         <h3>MT4/MT5-Verlauf importieren</h3>
-        <p>Trades gesammelt aus einem Bericht (HTML) oder einer CSV importieren, die du in MT4/MT5 am Computer gespeichert hast. Kein EA einzurichten und kein Broker-Login nötig.</p>
+        <p>Trades gesammelt aus einem Bericht (HTML) oder einer CSV importieren, die du in MT4/MT5 am Computer gespeichert hast. Kein EA einzurichten und kein Broker-Login nötig. Auch CSV-Dateien anderer Broker gehen: Du legst fest, was jede Spalte ist (keine automatische Erkennung je Broker).</p>
 
         <ol class="mini-steps">
           <li>Den Handelsverlauf in MT4/MT5 am Computer als Bericht speichern</li>
           <li>Per AirDrop, iCloud Drive oder E-Mail aufs Handy schicken</li>
-          <li>Oben rechts „Mein Bereich“ → „Einstellungen“ antippen und die Datei auswählen</li>
+          <li>Oben rechts „Mein Bereich“ → „Handelsverlauf importieren“ antippen und die Datei auswählen</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">MT4/MT5-Import im App Store ansehen</a></p>
         <p class="note">In MT4 den Reiter „Kontoverlauf“, in MT5 den Reiter „Verlauf“ verwenden, um den Bericht zu speichern. Keine Datei zur Hand? Erfasse zuerst den heutigen Trade von Hand. Die neueste Version der App ist erforderlich. Manche Broker-Formate lassen sich eventuell nicht lesen. MetaTrader, MT4 und MT5 sind Marken der MetaQuotes Software Corp. Diese App steht in keiner Verbindung zu MetaQuotes und wird nicht von MetaQuotes unterstützt.</p>
@@ -460,7 +468,7 @@
           <p><span class="plan-label">Monatlich</span> <span class="plan-price">Lokaler Preis im App Store</span></p>
           <p><span class="plan-label">Jährlich</span> <span class="plan-price">Lokaler Preis im App Store</span> <span class="plan-save">Günstiger als ein Jahr lang monatlich zu zahlen</span></p>
         </div>
-        <p>Beide Pläne beginnen mit einer 14-tägigen kostenlosen Testphase (einmal pro Person, für einen der Pläne).</p>
+        <p>Beide Pläne beginnen mit einer 14-tägigen kostenlosen Testphase (einmal pro Person, für einen der Pläne). Bei Google Play dauert die kostenlose Testphase 7 Tage.</p>
       </div>
     </div>
     <p class="free-line">Erfassen (ein Konto), Monatsstatistik, MT4/MT5-Import, Kalender, Widgets, Backups und eigene Regeln sind kostenlos nutzbar. Auch der kostenlose Plan zeigt keine Werbung.</p>
@@ -480,7 +488,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">Preis</th><td>Kostenlos</td><td class="col-pro">Monatlich oder jährlich, in deiner Währung im App Store</td></tr>
-          <tr><th scope="row">Testphase</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Nicht enthalten</span></td><td class="col-pro">14 Tage (einmal pro Person)</td></tr>
+          <tr><th scope="row">Testphase</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Nicht enthalten</span></td><td class="col-pro">14 Tage (einmal pro Person) (bei Google Play 7 Tage)</td></tr>
           <tr><th scope="row">Verlängerung</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Nicht enthalten</span></td><td class="col-pro">Verlängert sich automatisch bis zur Kündigung</td></tr>
         </tbody>
       </table>
@@ -501,13 +509,13 @@
       </ul>
     </details>
     <p class="cancel-line">Kündigen in den iPhone-Einstellungen → dein Name → Abonnements. Kündigst du mindestens 24 Stunden vor Ende der Testphase, fallen keine Kosten an.</p>
-    <p class="fineprint">Die Preise werden im App Store in deiner Landeswährung angezeigt und unterscheiden sich je nach Land/Region. Monats- und Jahresplan beginnen mit einer 14-tägigen kostenlosen Testphase (einmal pro Person, für einen der beiden Pläne); kündigst du mindestens 24 Stunden vor ihrem Ende (bei Google Play vor ihrem Ende), entstehen keine Kosten. Danach wird automatisch der gewählte Plan berechnet. Abos verlängern sich automatisch. Kündigst du im App Store mindestens 24 Stunden vor Ablauf des Zeitraums oder bei Google Play vor dem nächsten Verlängerungsdatum, fallen für den nächsten Zeitraum keine Kosten an. Details in unseren <a href="terms-de.html">Nutzungsbedingungen</a> und der <a href="privacy-policy-de.html">Datenschutzerklärung</a>.</p>
+    <p class="fineprint">Die Preise werden im App Store in deiner Landeswährung angezeigt und unterscheiden sich je nach Land/Region. Monats- und Jahresplan beginnen mit einer 14-tägigen kostenlosen Testphase (einmal pro Person, für einen der beiden Pläne); kündigst du mindestens 24 Stunden vor ihrem Ende (bei Google Play vor ihrem Ende), entstehen keine Kosten. Bei Google Play dauert die kostenlose Testphase 7 Tage. Danach wird automatisch der gewählte Plan berechnet. Abos verlängern sich automatisch. Kündigst du im App Store mindestens 24 Stunden vor Ablauf des Zeitraums oder bei Google Play vor dem nächsten Verlängerungsdatum, fallen für den nächsten Zeitraum keine Kosten an. Details in unseren <a href="terms-de.html">Nutzungsbedingungen</a> und der <a href="privacy-policy-de.html">Datenschutzerklärung</a>.</p>
     <p class="fineprint">Stand: November 2026. Welche Funktionen kostenlos oder PRO sind, kann sich ändern.</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Kostenlos starten</a>
     </div>
-    <p class="fineprint plan-how">PRO startest du in der App mit einer 14-tägigen kostenlosen Testphase (einmal pro Person; kostenpflichtig, verlängert sich automatisch).</p>
+    <p class="fineprint plan-how">PRO startest du in der App mit einer 14-tägigen kostenlosen Testphase (einmal pro Person; kostenpflichtig, verlängert sich automatisch). Bei Google Play dauert die kostenlose Testphase 7 Tage.</p>
   </div>
 </section>
 
@@ -530,11 +538,11 @@
       </details>
 <details class="faq-item">
         <summary>Wie importiere ich meinen MT4/MT5-Verlauf?</summary>
-        <div class="faq-a">Am Computer in MT4 mit der rechten Maustaste auf den Reiter „Kontoverlauf“ bzw. in MT5 auf „Verlauf“ klicken und einen Bericht speichern (.htm in MT4, .html in MT5). Die Datei per AirDrop, iCloud Drive oder E-Mail aufs Handy schicken und in der App unter „Mein Bereich“ (oben rechts) → „Einstellungen“ → „MT4/MT5-Handelsverlauf importieren“ auswählen. CSV-Dateien im MT4/MT5-Format lassen sich ebenfalls importieren. Manche Broker-Formate lassen sich eventuell nicht lesen. Die neueste Version der App ist erforderlich.</div>
+        <div class="faq-a">Am Computer in MT4 mit der rechten Maustaste auf den Reiter „Kontoverlauf“ bzw. in MT5 auf „Verlauf“ klicken und einen Bericht speichern (.htm in MT4, .html in MT5). Die Datei per AirDrop, iCloud Drive oder E-Mail aufs Handy schicken und in der App unter „Mein Bereich“ (oben rechts) → „Handelsverlauf importieren“ auswählen. CSV-Dateien lassen sich ebenfalls importieren (bei anderen Formaten als MT4/MT5 legst du die Spalten fest). Manche Broker-Formate lassen sich eventuell nicht lesen. Die neueste Version der App ist erforderlich.</div>
       </details>
 <details class="faq-item">
         <summary>Kann ich die App mit Brokern ohne MT4/MT5 nutzen?</summary>
-        <div class="faq-a">Ja. Du kannst Trades manuell erfassen; sie werden genauso ausgewertet wie importierte. Wenn dein Broker einen MT4/MT5-Bericht oder eine CSV exportieren kann, kannst du deine Trades auch gesammelt importieren.</div>
+        <div class="faq-a">Ja. Du kannst Trades manuell erfassen; sie werden genauso ausgewertet wie importierte. Neben MT4/MT5-Berichten kannst du auch eine CSV mit dem Handelsverlauf deines Brokers gesammelt importieren, indem du festlegst, was jede Spalte ist. Manche Formate lassen sich eventuell nicht lesen.</div>
       </details>
 <details class="faq-item">
         <summary>Kann ich mein Abo jederzeit kündigen?</summary>
@@ -543,6 +551,10 @@
 <details class="faq-item">
         <summary>Gibt es eine Android-Version?</summary>
         <div class="faq-a">Die Android-Version befindet sich bei Google Play im geschlossenen Test, an dem du als Tester teilnehmen kannst (kostenloser Download, PRO ist kostenpflichtig). Ein Termin für die öffentliche Veröffentlichung steht noch nicht fest.</div>
+      </details>
+<details class="faq-item">
+        <summary>Kann ich die App für ein Prop-Firm-Challenge-Konto nutzen?</summary>
+        <div class="faq-a">Gib für ein Konto ein Tagesverlustlimit, einen maximalen Drawdown und ein Gewinnziel ein; die Startseite zeigt dann den verbleibenden Spielraum (PRO). Das ist eine Schätzung aus deinem erfassten G/V; offene Positionen und der Tagesschluss des Brokers sind nicht enthalten; Gebühren oder Swaps fehlen je nach Erfassung eventuell. Prüfe immer die Angaben deines Brokers. In manchen Ländern ist der Devisenhandel mit ausländischen Firmen oder die Nutzung von Prop-Firmen gesetzlich eingeschränkt. Prüfe die Regeln in deinem Land.</div>
       </details>
 <details class="faq-item">
         <summary>Gibt die App Anlageberatung?</summary>
@@ -586,12 +598,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></p>
         <p class="foot-tag">Ein Trading-Tagebuch, das komplett auf Smartphone oder Tablet läuft. Eintragen, analysieren und sehen, was deine Aufzeichnungen zeigen.</p>
       </div>
@@ -631,12 +643,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="Im App Store laden" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">App laden</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">Tester werden</a>

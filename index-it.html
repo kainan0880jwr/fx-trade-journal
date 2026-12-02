@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "USD"
   },
-  "featureList": "Registrazione di un trade con un minimo di tre tocchi, Percentuale di successo, pips e profit factor automatici, Calendario, Report mensili, Import dello storico MT4/MT5 (report o CSV), Schede di statistiche da condividere, Calcolatore della dimensione di posizione, Badge, Widget, Blocco biometrico dell’app, Analisi per ora, tag, rischio/rendimento e capitale (PRO)",
+  "featureList": "Registrazione di un trade con un minimo di tre tocchi, Percentuale di successo, pips e profit factor automatici, Calendario, Report mensili, Import dello storico MT4/MT5 (report o CSV), Schede di statistiche da condividere, Calcolatore della dimensione di posizione, Badge, Widget, Blocco biometrico dell’app, Analisi per ora, tag, rischio/rendimento e capitale (PRO), Import di altri CSV scegliendo le colonne, Giorni senza trade, Importi nascosti",
   "description": "Un’app di diario di trading Forex. Registra un trade con un minimo di 3 tocchi; percentuale di successo, pips e profit factor si calcolano da ciò che inserisci. I trade sono cifrati e salvati sul dispositivo (tranne le immagini dei grafici), senza sincronizzazione cloud. Funzioni di base gratuite; analisi dettagliate e altro con PRO (abbonamento a pagamento con rinnovo automatico)."
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "Come importo lo storico di MT4/MT5?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sul computer, fai clic destro sulla scheda Storico del conto in MT4 o Storico in MT5 e salva un report (.htm in MT4, .html in MT5). Invia il file al telefono con AirDrop, iCloud Drive o e-mail e sceglilo nell’app da «La mia pagina» (in alto a destra) → «Impostazioni» → «Importazione cronologia MT4/MT5». Si possono importare anche CSV in formato MT4/MT5. Alcuni formati dei broker potrebbero non essere leggibili. Serve la versione più recente dell’app."
+        "text": "Sul computer, fai clic destro sulla scheda Storico del conto in MT4 o Storico in MT5 e salva un report (.htm in MT4, .html in MT5). Invia il file al telefono con AirDrop, iCloud Drive o e-mail e sceglilo nell’app da «La mia pagina» (in alto a destra) → «Importa lo storico». Si possono importare anche CSV (per i formati diversi da MT4/MT5 indichi le colonne). Alcuni formati dei broker potrebbero non essere leggibili. Serve la versione più recente dell’app."
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "Posso usarla con un broker che non usa MT4/MT5?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì. Puoi registrare i trade a mano e vengono analizzati come quelli importati. Se il tuo broker consente di esportare un report o un CSV MT4/MT5, puoi anche importare i trade in blocco."
+        "text": "Sì. Puoi registrare i trade a mano e vengono analizzati come quelli importati. Oltre ai report MT4/MT5, puoi importare in blocco un CSV dello storico del tuo broker indicando che cos’è ogni colonna. Alcuni formati potrebbero non essere leggibili."
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "La versione Android è in test chiuso su Google Play e puoi partecipare come tester (download gratuito; PRO a pagamento). La data di uscita pubblica non è ancora fissata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usarla per un conto challenge di una prop firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inserisci per un conto la perdita giornaliera massima, il drawdown massimo e l'obiettivo di profitto: la Home mostra il margine rimasto (PRO). È una stima dai P/L che registri; non include posizioni aperte né l'orario di chiusura del broker, e commissioni o swap possono mancare a seconda di come hai registrato. Verifica sempre sulla piattaforma del tuo broker. In alcuni paesi il trading forex con società estere o l'uso di prop firm è limitato dalla legge. Verifica le regole del tuo paese."
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></a>
     <nav aria-label="Menu della pagina">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Cerchiamo tester per la versione Android</p>
-    <p>Prima del lancio ufficiale su Google Play, cerchiamo persone che provino l'app in anteprima. L'app è gratuita (le funzioni PRO sono a pagamento, con 14 giorni di prova gratuita).</p>
+    <p>Prima del lancio ufficiale su Google Play, cerchiamo persone che provino l'app in anteprima. L'app è gratuita (le funzioni PRO sono a pagamento, con 7 giorni di prova gratuita).</p>
     <ol>
       <li>Apri il <a href="https://groups.google.com/g/fx-trade-journal-testers">gruppo Google dei tester</a> e tocca «Iscriviti al gruppo»</li>
       <li>Nella <a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">pagina di adesione al test</a>, tocca «Diventa un tester» e installa l’app da Google Play</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">Gratis</p>
         <h3>Importa lo storico di MT4/MT5</h3>
-        <p>Importa i trade in blocco da un report (HTML) o da un CSV salvato in MT4/MT5 sul computer. Nessun EA da configurare e nessun login al broker.</p>
+        <p>Importa i trade in blocco da un report (HTML) o da un CSV salvato in MT4/MT5 sul computer. Nessun EA da configurare e nessun login al broker. Vanno bene anche i CSV di altri broker: indichi tu che cos’è ogni colonna (nessun riconoscimento automatico per broker).</p>
 
         <ol class="mini-steps">
           <li>Salva lo storico come report in MT4/MT5 sul computer</li>
           <li>Invialo al telefono con AirDrop, iCloud Drive o e-mail</li>
-          <li>Tocca «La mia pagina» (in alto a destra) → «Impostazioni» e scegli il file</li>
+          <li>Tocca «La mia pagina» (in alto a destra) → «Importa lo storico» e scegli il file</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Vedi l’import MT4/MT5 sull’App Store</a></p>
         <p class="note">In MT4 usa la scheda Storico del conto e in MT5 la scheda Storico per salvare il report. Non hai il file? Registra prima a mano il trade di oggi. Serve la versione più recente dell’app. Alcuni formati dei broker potrebbero non essere leggibili. MetaTrader, MT4 e MT5 sono marchi di MetaQuotes Software Corp. Questa app non è affiliata né approvata da MetaQuotes.</p>
@@ -460,7 +468,7 @@
           <p><span class="plan-label">Mensile</span> <span class="plan-price">Prezzo locale sull’App Store</span></p>
           <p><span class="plan-label">Annuale</span> <span class="plan-price">Prezzo locale sull’App Store</span> <span class="plan-save">Costa meno che pagare mensilmente per un anno</span></p>
         </div>
-        <p>Entrambi i piani iniziano con una prova gratuita di 14 giorni (una volta per persona, su uno dei due piani).</p>
+        <p>Entrambi i piani iniziano con una prova gratuita di 14 giorni (una volta per persona, su uno dei due piani). Su Google Play la prova gratuita dura 7 giorni.</p>
       </div>
     </div>
     <p class="free-line">Registrazione (un conto), statistiche mensili, importazione MT4/MT5, calendario, widget, backup e le tue regole sono gratuiti. Anche il piano gratuito non ha pubblicità.</p>
@@ -480,7 +488,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">Prezzo</th><td>Gratis</td><td class="col-pro">Mensile o annuale, nella tua valuta sull’App Store</td></tr>
-          <tr><th scope="row">Prova gratuita</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Non incluso</span></td><td class="col-pro">14 giorni (una volta per persona)</td></tr>
+          <tr><th scope="row">Prova gratuita</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Non incluso</span></td><td class="col-pro">14 giorni (una volta per persona) (7 giorni su Google Play)</td></tr>
           <tr><th scope="row">Rinnovo</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Non incluso</span></td><td class="col-pro">Si rinnova automaticamente fino alla disdetta</td></tr>
         </tbody>
       </table>
@@ -501,13 +509,13 @@
       </ul>
     </details>
     <p class="cancel-line">Disdici in Impostazioni dell’iPhone → il tuo nome → Abbonamenti. Se disdici almeno 24 ore prima della fine della prova gratuita, non ti viene addebitato nulla.</p>
-    <p class="fineprint">I prezzi sono mostrati nella tua valuta locale su App Store e variano in base al paese/regione. I piani mensile e annuale iniziano con 14 giorni di prova gratuita (una sola volta a persona, su uno dei due); se annulli almeno 24 ore prima della fine della prova (su Google Play, prima della fine) non ti verrà addebitato nulla. Al termine della prova ti verrà addebitato automaticamente il piano scelto. Gli abbonamenti si rinnovano automaticamente. Se annulli almeno 24 ore prima della fine del periodo sull'App Store, o prima della prossima data di rinnovo su Google Play, il periodo successivo non ti verrà addebitato. Per i dettagli consulta i nostri <a href="terms-it.html">Termini di servizio</a> e la nostra <a href="privacy-policy-it.html">Informativa sulla privacy</a>.</p>
+    <p class="fineprint">I prezzi sono mostrati nella tua valuta locale su App Store e variano in base al paese/regione. I piani mensile e annuale iniziano con 14 giorni di prova gratuita (una sola volta a persona, su uno dei due); se annulli almeno 24 ore prima della fine della prova (su Google Play, prima della fine) non ti verrà addebitato nulla. Su Google Play la prova gratuita dura 7 giorni. Al termine della prova ti verrà addebitato automaticamente il piano scelto. Gli abbonamenti si rinnovano automaticamente. Se annulli almeno 24 ore prima della fine del periodo sull'App Store, o prima della prossima data di rinnovo su Google Play, il periodo successivo non ti verrà addebitato. Per i dettagli consulta i nostri <a href="terms-it.html">Termini di servizio</a> e la nostra <a href="privacy-policy-it.html">Informativa sulla privacy</a>.</p>
     <p class="fineprint">Situazione a novembre 2026. Le funzioni gratuite o PRO possono cambiare.</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Inizia gratis</a>
     </div>
-    <p class="fineprint plan-how">PRO si attiva dall’app con una prova gratuita di 14 giorni (una volta per persona; a pagamento, rinnovo automatico).</p>
+    <p class="fineprint plan-how">PRO si attiva dall’app con una prova gratuita di 14 giorni (una volta per persona; a pagamento, rinnovo automatico). Su Google Play la prova gratuita dura 7 giorni.</p>
   </div>
 </section>
 
@@ -530,11 +538,11 @@
       </details>
 <details class="faq-item">
         <summary>Come importo lo storico di MT4/MT5?</summary>
-        <div class="faq-a">Sul computer, fai clic destro sulla scheda Storico del conto in MT4 o Storico in MT5 e salva un report (.htm in MT4, .html in MT5). Invia il file al telefono con AirDrop, iCloud Drive o e-mail e sceglilo nell’app da «La mia pagina» (in alto a destra) → «Impostazioni» → «Importazione cronologia MT4/MT5». Si possono importare anche CSV in formato MT4/MT5. Alcuni formati dei broker potrebbero non essere leggibili. Serve la versione più recente dell’app.</div>
+        <div class="faq-a">Sul computer, fai clic destro sulla scheda Storico del conto in MT4 o Storico in MT5 e salva un report (.htm in MT4, .html in MT5). Invia il file al telefono con AirDrop, iCloud Drive o e-mail e sceglilo nell’app da «La mia pagina» (in alto a destra) → «Importa lo storico». Si possono importare anche CSV (per i formati diversi da MT4/MT5 indichi le colonne). Alcuni formati dei broker potrebbero non essere leggibili. Serve la versione più recente dell’app.</div>
       </details>
 <details class="faq-item">
         <summary>Posso usarla con un broker che non usa MT4/MT5?</summary>
-        <div class="faq-a">Sì. Puoi registrare i trade a mano e vengono analizzati come quelli importati. Se il tuo broker consente di esportare un report o un CSV MT4/MT5, puoi anche importare i trade in blocco.</div>
+        <div class="faq-a">Sì. Puoi registrare i trade a mano e vengono analizzati come quelli importati. Oltre ai report MT4/MT5, puoi importare in blocco un CSV dello storico del tuo broker indicando che cos’è ogni colonna. Alcuni formati potrebbero non essere leggibili.</div>
       </details>
 <details class="faq-item">
         <summary>Posso annullare l'abbonamento in qualsiasi momento?</summary>
@@ -543,6 +551,10 @@
 <details class="faq-item">
         <summary>Esiste una versione Android?</summary>
         <div class="faq-a">La versione Android è in test chiuso su Google Play e puoi partecipare come tester (download gratuito; PRO a pagamento). La data di uscita pubblica non è ancora fissata.</div>
+      </details>
+<details class="faq-item">
+        <summary>Posso usarla per un conto challenge di una prop firm?</summary>
+        <div class="faq-a">Inserisci per un conto la perdita giornaliera massima, il drawdown massimo e l'obiettivo di profitto: la Home mostra il margine rimasto (PRO). È una stima dai P/L che registri; non include posizioni aperte né l'orario di chiusura del broker, e commissioni o swap possono mancare a seconda di come hai registrato. Verifica sempre sulla piattaforma del tuo broker. In alcuni paesi il trading forex con società estere o l'uso di prop firm è limitato dalla legge. Verifica le regole del tuo paese.</div>
       </details>
 <details class="faq-item">
         <summary>L'app offre consulenza sugli investimenti?</summary>
@@ -586,12 +598,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></p>
         <p class="foot-tag">Un diario di trading che funziona interamente su smartphone o tablet. Registra, analizza e osserva cosa mostrano i tuoi dati.</p>
       </div>
@@ -631,12 +643,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="Scarica dall’App Store" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Scarica l’app</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">Diventa tester</a>

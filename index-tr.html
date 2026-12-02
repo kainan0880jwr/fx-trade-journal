@@ -54,7 +54,7 @@
     "price": "0",
     "priceCurrency": "TRY"
   },
-  "featureList": "En az üç dokunuşla işlem kaydı, Otomatik kazanma oranı, pip ve kâr faktörü, Takvim, Aylık raporlar, MT4/MT5 işlem geçmişi içe aktarma (rapor veya CSV), Paylaşılabilir istatistik kartları, Pozisyon büyüklüğü hesaplayıcı, Başarı rozetleri, Widget’lar, Biyometrik uygulama kilidi, Saat, etiket, risk-ödül ve özsermaye analizi (PRO)",
+  "featureList": "En az üç dokunuşla işlem kaydı, Otomatik kazanma oranı, pip ve kâr faktörü, Takvim, Aylık raporlar, MT4/MT5 işlem geçmişi içe aktarma (rapor veya CSV), Paylaşılabilir istatistik kartları, Pozisyon büyüklüğü hesaplayıcı, Başarı rozetleri, Widget’lar, Biyometrik uygulama kilidi, Saat, etiket, risk-ödül ve özsermaye analizi (PRO), Sütun seçerek diğer CSV dosyalarını içe aktarma, İşlemsiz günler, Tutarları gizleme",
   "description": "Bir forex işlem günlüğü uygulaması. Bir işlemi en az 3 dokunuşla kaydedin; kazanma oranı, pip ve kâr faktörü girdiklerinizden hesaplanır. İşlem kayıtları şifrelenerek cihazda saklanır (grafik görselleri hariç), bulut senkronizasyonu yoktur. Temel özellikler ücretsiz; ayrıntılı analizler ve daha fazlası PRO’da (otomatik yenilenen ücretli abonelik)."
 }</script>
 <script type="application/ld+json">{
@@ -90,7 +90,7 @@
       "name": "MT4/MT5 geçmişimi nasıl içe aktarırım?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bilgisayarda MT4’te Hesap Geçmişi, MT5’te Geçmiş sekmesine sağ tıklayıp bir rapor kaydedin (MT4’te .htm, MT5’te .html). Dosyayı AirDrop, iCloud Drive veya e-postayla telefona gönderin ve uygulamada sağ üstteki \"Sayfam\" → \"Ayarlar\" → \"MT4/MT5 İşlem Geçmişi İçe Aktarma\" bölümünden seçin. MT4/MT5 biçimindeki CSV dosyaları da içe aktarılabilir. Bazı aracı kurumların biçimleri okunamayabilir. Uygulamanın en son sürümü gerekir."
+        "text": "Bilgisayarda MT4’te Hesap Geçmişi, MT5’te Geçmiş sekmesine sağ tıklayıp bir rapor kaydedin (MT4’te .htm, MT5’te .html). Dosyayı AirDrop, iCloud Drive veya e-postayla telefona gönderin ve uygulamada sağ üstteki \"Sayfam\" → \"İşlem geçmişini içe aktar\" bölümünden seçin. CSV dosyaları da içe aktarılabilir (MT4/MT5 dışındaki biçimlerde sütunları siz seçersiniz). Bazı aracı kurumların biçimleri okunamayabilir. Uygulamanın en son sürümü gerekir."
       }
     },
     {
@@ -98,7 +98,7 @@
       "name": "MT4/MT5 kullanmayan bir aracı kurumla kullanabilir miyim?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. İşlemleri elle kaydedebilirsiniz; içe aktarılanlarla aynı şekilde analiz edilir. Aracı kurumunuz MT4/MT5 raporu veya CSV dışa aktarabiliyorsa işlemlerinizi toplu olarak da içe aktarabilirsiniz."
+        "text": "Evet. İşlemleri elle kaydedebilirsiniz; içe aktarılanlarla aynı şekilde analiz edilir. MT4/MT5 raporlarının yanı sıra, aracı kurumunuzun işlem geçmişi CSV dosyasını da hangi sütunun ne olduğunu seçerek toplu olarak içe aktarabilirsiniz. Bazı biçimler okunamayabilir."
       }
     },
     {
@@ -115,6 +115,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Android sürümü Google Play’de kapalı testte ve testçi olarak katılabilirsiniz (indirme ücretsiz; PRO ücretli). Herkese açık çıkış tarihi henüz belli değil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Prop firma challenge hesabı için kullanabilir miyim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bir hesap için günlük zarar limiti, maksimum düşüş ve kâr hedefi girin; Ana sayfa kalan payı gösterir (PRO). Kaydettiğiniz K/Z'den bir tahmindir; açık pozisyonlar ve aracı kurumun gün kapanışı dahil değildir; kaydetme şeklinize göre ücretler veya swaplar eksik olabilir. Her zaman aracı kurumunuzun ekranından kontrol edin. Bazı ülkelerde yurt dışı şirketlerle forex işlemi veya prop firm kullanımı yasayla kısıtlanmıştır. Bulunduğunuz ülkenin kurallarını kontrol edin."
       }
     },
     {
@@ -159,12 +167,12 @@
 <header class="nav">
   <div class="wrap nav-row">
     <a class="brand" href="#main"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></a>
     <nav aria-label="Sayfa menüsü">
       <ul class="nav-links">
@@ -198,7 +206,7 @@
 <div class="android-notice" id="android">
   <div class="wrap">
     <p class="android-notice-title">Android sürümü için test kullanıcıları arıyoruz</p>
-    <p>Google Play’deki resmi yayından önce uygulamayı ilk deneyecek kişiler arıyoruz. Uygulama ücretsizdir (PRO özellikler ücretlidir, 14 günlük ücretsiz deneme vardır).</p>
+    <p>Google Play’deki resmi yayından önce uygulamayı ilk deneyecek kişiler arıyoruz. Uygulama ücretsizdir (PRO özellikler ücretlidir, 7 günlük ücretsiz deneme vardır).</p>
     <ol>
       <li><a href="https://groups.google.com/g/fx-trade-journal-testers">Test kullanıcıları Google Grubu</a>’nu açın ve “Gruba katıl”a dokunun</li>
       <li><a data-cta="android-notice" href="https://play.google.com/apps/testing/com.fxtradejournal.app">Teste katılma sayfasında</a> “Test kullanıcısı ol”a dokunup Google Play’den yükleyin</li>
@@ -330,12 +338,12 @@
 <article class="card" id="mt4">
         <p class="tag">Ücretsiz</p>
         <h3>MT4/MT5 geçmişini içe aktarın</h3>
-        <p>Bilgisayardaki MT4/MT5’te kaydettiğiniz bir rapordan (HTML) veya CSV’den işlemleri toplu olarak içe aktarın. EA kurmanız veya aracı kuruma giriş yapmanız gerekmez.</p>
+        <p>Bilgisayardaki MT4/MT5’te kaydettiğiniz bir rapordan (HTML) veya CSV’den işlemleri toplu olarak içe aktarın. EA kurmanız veya aracı kuruma giriş yapmanız gerekmez. Diğer aracı kurumların CSV dosyaları da olur: hangi sütunun ne olduğunu siz seçersiniz (kuruma göre otomatik algılama yoktur).</p>
 
         <ol class="mini-steps">
           <li>Bilgisayardaki MT4/MT5’te işlem geçmişini rapor olarak kaydedin</li>
           <li>AirDrop, iCloud Drive veya e-postayla telefona gönderin</li>
-          <li>Sağ üstteki &quot;Sayfam&quot; → &quot;Ayarlar&quot;a dokunup dosyayı seçin</li>
+          <li>Sağ üstteki &quot;Sayfam&quot; → &quot;İşlem geçmişini içe aktar&quot;a dokunup dosyayı seçin</li>
         </ol>
         <p class="card-cta"><a class="text-link ios-cta" data-cta="mt4" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">MT4/MT5 içe aktarmayı App Store’da görün</a></p>
         <p class="note">Raporu kaydetmek için MT4’te Hesap Geçmişi, MT5’te Geçmiş sekmesini kullanın. Elinizde dosya yok mu? Önce bugünkü işlemi elle kaydedin. Uygulamanın en son sürümü gerekir. Bazı aracı kurumların biçimleri okunamayabilir. MetaTrader, MT4 ve MT5, MetaQuotes Software Corp.’un ticari markalarıdır. Bu uygulama MetaQuotes ile bağlantılı değildir ve MetaQuotes tarafından onaylanmamıştır.</p>
@@ -460,7 +468,7 @@
           <p><span class="plan-label">Aylık</span> <span class="plan-price">App Store’da yerel fiyat</span></p>
           <p><span class="plan-label">Yıllık</span> <span class="plan-price">App Store’da yerel fiyat</span> <span class="plan-save">Bir yıl boyunca aylık ödemekten daha uygun</span></p>
         </div>
-        <p>İki plan da 14 günlük ücretsiz denemeyle başlar (kişi başı bir kez, planlardan biri için).</p>
+        <p>İki plan da 14 günlük ücretsiz denemeyle başlar (kişi başı bir kez, planlardan biri için). Google Play'de ücretsiz deneme 7 gündür.</p>
       </div>
     </div>
     <p class="free-line">Kayıt (tek hesap), aylık istatistikler, MT4/MT5 içe aktarma, takvim, widget’lar, yedekler ve kendi kurallarınız ücretsizdir. Ücretsiz planda da reklam yoktur.</p>
@@ -480,7 +488,7 @@
         </tbody>
         <tbody class="terms-rows">
           <tr><th scope="row">Fiyat</th><td>Ücretsiz</td><td class="col-pro">Aylık veya yıllık, App Store’da kendi para biriminizde</td></tr>
-          <tr><th scope="row">Ücretsiz deneme</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Dahil değil</span></td><td class="col-pro">14 gün (kişi başı bir kez)</td></tr>
+          <tr><th scope="row">Ücretsiz deneme</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Dahil değil</span></td><td class="col-pro">14 gün (kişi başı bir kez) (Google Play'de 7 gün)</td></tr>
           <tr><th scope="row">Yenileme</th><td><span class="mark mark-none" aria-hidden="true">—</span><span class="sr-only">Dahil değil</span></td><td class="col-pro">İptal edene kadar otomatik yenilenir</td></tr>
         </tbody>
       </table>
@@ -501,13 +509,13 @@
       </ul>
     </details>
     <p class="cancel-line">iPhone Ayarlar → adınız → Abonelikler’den iptal edin. Ücretsiz deneme bitmeden en az 24 saat önce iptal ederseniz ücret alınmaz.</p>
-    <p class="fineprint">Fiyatlar App Store'da yerel para biriminizde gösterilir ve ülkeye/bölgeye göre değişir. Aylık ve yıllık planlar 14 günlük ücretsiz denemeyle başlar (kişi başı, planlardan birinde bir kez); deneme bitmeden en az 24 saat önce (Google Play’de bitmeden önce) iptal ederseniz ücretlendirilmezsiniz. Deneme sona erdiğinde seçtiğiniz plan için otomatik olarak ücretlendirilirsiniz. Abonelikler otomatik olarak yenilenir. App Store'da dönemin bitiminden en az 24 saat önce veya Google Play'de bir sonraki yenileme tarihinden önce iptal ederseniz sonraki dönem için ücret alınmaz. Ayrıntılar için <a href="terms-tr.html">Kullanım Koşulları</a> ve <a href="privacy-policy-tr.html">Gizlilik Politikası</a>'na bakın.</p>
+    <p class="fineprint">Fiyatlar App Store'da yerel para biriminizde gösterilir ve ülkeye/bölgeye göre değişir. Aylık ve yıllık planlar 14 günlük ücretsiz denemeyle başlar (kişi başı, planlardan birinde bir kez); deneme bitmeden en az 24 saat önce (Google Play’de bitmeden önce) iptal ederseniz ücretlendirilmezsiniz. Google Play'de ücretsiz deneme 7 gündür. Deneme sona erdiğinde seçtiğiniz plan için otomatik olarak ücretlendirilirsiniz. Abonelikler otomatik olarak yenilenir. App Store'da dönemin bitiminden en az 24 saat önce veya Google Play'de bir sonraki yenileme tarihinden önce iptal ederseniz sonraki dönem için ücret alınmaz. Ayrıntılar için <a href="terms-tr.html">Kullanım Koşulları</a> ve <a href="privacy-policy-tr.html">Gizlilik Politikası</a>'na bakın.</p>
     <p class="fineprint">Kasım 2026 itibarıyla. Hangi özelliklerin ücretsiz ya da PRO olduğu değişebilir.</p>
 
     <div class="plan-actions">
       <a class="btn btn-primary ios-cta" data-cta="compare-free" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Ücretsiz başla</a>
     </div>
-    <p class="fineprint plan-how">PRO, uygulama içinden 14 günlük ücretsiz denemeyle başlar (kişi başı bir kez; ücretli, otomatik yenilenir).</p>
+    <p class="fineprint plan-how">PRO, uygulama içinden 14 günlük ücretsiz denemeyle başlar (kişi başı bir kez; ücretli, otomatik yenilenir). Google Play'de ücretsiz deneme 7 gündür.</p>
   </div>
 </section>
 
@@ -530,11 +538,11 @@
       </details>
 <details class="faq-item">
         <summary>MT4/MT5 geçmişimi nasıl içe aktarırım?</summary>
-        <div class="faq-a">Bilgisayarda MT4’te Hesap Geçmişi, MT5’te Geçmiş sekmesine sağ tıklayıp bir rapor kaydedin (MT4’te .htm, MT5’te .html). Dosyayı AirDrop, iCloud Drive veya e-postayla telefona gönderin ve uygulamada sağ üstteki &quot;Sayfam&quot; → &quot;Ayarlar&quot; → &quot;MT4/MT5 İşlem Geçmişi İçe Aktarma&quot; bölümünden seçin. MT4/MT5 biçimindeki CSV dosyaları da içe aktarılabilir. Bazı aracı kurumların biçimleri okunamayabilir. Uygulamanın en son sürümü gerekir.</div>
+        <div class="faq-a">Bilgisayarda MT4’te Hesap Geçmişi, MT5’te Geçmiş sekmesine sağ tıklayıp bir rapor kaydedin (MT4’te .htm, MT5’te .html). Dosyayı AirDrop, iCloud Drive veya e-postayla telefona gönderin ve uygulamada sağ üstteki &quot;Sayfam&quot; → &quot;İşlem geçmişini içe aktar&quot; bölümünden seçin. CSV dosyaları da içe aktarılabilir (MT4/MT5 dışındaki biçimlerde sütunları siz seçersiniz). Bazı aracı kurumların biçimleri okunamayabilir. Uygulamanın en son sürümü gerekir.</div>
       </details>
 <details class="faq-item">
         <summary>MT4/MT5 kullanmayan bir aracı kurumla kullanabilir miyim?</summary>
-        <div class="faq-a">Evet. İşlemleri elle kaydedebilirsiniz; içe aktarılanlarla aynı şekilde analiz edilir. Aracı kurumunuz MT4/MT5 raporu veya CSV dışa aktarabiliyorsa işlemlerinizi toplu olarak da içe aktarabilirsiniz.</div>
+        <div class="faq-a">Evet. İşlemleri elle kaydedebilirsiniz; içe aktarılanlarla aynı şekilde analiz edilir. MT4/MT5 raporlarının yanı sıra, aracı kurumunuzun işlem geçmişi CSV dosyasını da hangi sütunun ne olduğunu seçerek toplu olarak içe aktarabilirsiniz. Bazı biçimler okunamayabilir.</div>
       </details>
 <details class="faq-item">
         <summary>Aboneliğimi istediğim zaman iptal edebilir miyim?</summary>
@@ -543,6 +551,10 @@
 <details class="faq-item">
         <summary>Android sürümü var mı?</summary>
         <div class="faq-a">Android sürümü Google Play’de kapalı testte ve testçi olarak katılabilirsiniz (indirme ücretsiz; PRO ücretli). Herkese açık çıkış tarihi henüz belli değil.</div>
+      </details>
+<details class="faq-item">
+        <summary>Prop firma challenge hesabı için kullanabilir miyim?</summary>
+        <div class="faq-a">Bir hesap için günlük zarar limiti, maksimum düşüş ve kâr hedefi girin; Ana sayfa kalan payı gösterir (PRO). Kaydettiğiniz K/Z'den bir tahmindir; açık pozisyonlar ve aracı kurumun gün kapanışı dahil değildir; kaydetme şeklinize göre ücretler veya swaplar eksik olabilir. Her zaman aracı kurumunuzun ekranından kontrol edin. Bazı ülkelerde yurt dışı şirketlerle forex işlemi veya prop firm kullanımı yasayla kısıtlanmıştır. Bulunduğunuz ülkenin kurallarını kontrol edin.</div>
       </details>
 <details class="faq-item">
         <summary>Uygulama yatırım tavsiyesi veriyor mu?</summary>
@@ -586,12 +598,12 @@
     <div class="foot-grid">
       <div>
         <p class="foot-brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></p>
         <p class="foot-tag">Tamamen telefonunuzda veya tabletinizde çalışan bir işlem günlüğü. Kaydedin, analiz edin ve verilerinizin ne gösterdiğini görün.</p>
       </div>
@@ -631,12 +643,12 @@
 <aside class="sticky-cta" id="stickyCta" aria-label="App Store’dan indirin" hidden>
   <div class="sticky-inner">
     <span class="sticky-name"><svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
-        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"></rect>
-        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"></rect>
-        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"></rect>
-        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="6.4" y="8" width="1.2" height="7" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="4" y="14" width="6" height="13" rx="1.5" fill="var(--profit-large)"></rect>
+        <rect x="15.4" y="1" width="1.2" height="8" rx="0.6" fill="var(--loss-large)"></rect>
+        <rect x="13" y="8" width="6" height="19" rx="1.5" fill="var(--loss-large)"></rect>
+        <rect x="24.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"></rect>
+        <rect x="22" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"></rect>
       </svg><span>FX Trade Journal</span></span>
     <a class="btn btn-primary btn-sm ios-cta" data-cta="sticky" href="https://apps.apple.com/app/id6786188634?pt=129108253&amp;ct=lp-intl&amp;mt=8">Uygulamayı indir</a>
     <a class="btn btn-primary btn-sm android-cta" data-cta="android-sticky" href="#android">Testçi ol</a>
