@@ -293,6 +293,18 @@ details p{margin-top:.5rem; font-size:.92rem;}
 .faq-item summary{padding:1.1rem 0; font-size:1rem; min-height:48px;}
 .faq-a{padding:0 0 1.25rem; color:var(--ink-dim); max-width:46em;}
 
+/* family（同じブランドのアプリ） */
+.family-list{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; list-style:none; padding:0; margin:2rem 0 0;}
+.fam{display:flex; flex-direction:column; gap:.6rem; height:100%; padding:1.25rem; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); text-decoration:none; color:var(--ink-body);}
+a.fam:hover{border-color:var(--accent);}
+.fam img{width:56px; height:56px; border-radius:14px; box-shadow:0 0 0 1px var(--line-strong);}
+.fam b{color:var(--ink); font-size:1.02rem;}
+.fam span{font-size:.88rem; color:var(--ink-dim); line-height:1.6;}
+.fam.self{border-color:var(--accent); background:linear-gradient(160deg, var(--accent-dim), var(--surface) 60%);}
+.fam .st{margin-top:auto; font-size:.78rem; font-weight:700; color:var(--accent);}
+@media (max-width:900px){ .family-list{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media (max-width:480px){ .family-list{grid-template-columns:minmax(0,1fr);} }
+
 /* final */
 .final-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:2.5rem;}
 @media (max-width:899px){ .final-cta{order:-1;} }
