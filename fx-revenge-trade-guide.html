@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' https://www.googletagmanager.com data:; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://*.analytics.google.com https://*.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リベンジトレードを記録から見つける｜気持ちと時間を残す</title>
+<meta name="description" content="負けた直後に計画外で入る「リベンジトレード」を、自分の記録から見つける方法。残す3つの項目（直前の結果・守れたルール・気持ち）、直後の取引だけを抜き出して比べる手順、見直しの頻度を紹介します。">
+<link rel="canonical" href="https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html">
+<link rel="alternate" hreflang="ja" href="https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html">
+<link rel="alternate" hreflang="en" href="https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide-en.html">
+<link rel="alternate" hreflang="x-default" href="https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#05070C">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<link rel="icon" type="image/png" sizes="32x32" href="lp-assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="lp-assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="lp-assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FXトレードログ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="リベンジトレードを記録から見つける｜気持ちと時間を残す">
+<meta property="og:description" content="負けた直後の取引を、直前の結果・守れたルール・気持ちの記録から抜き出して比べる方法。">
+<meta property="og:url" content="https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html">
+<meta property="og:image" content="https://kainan0880jwr.github.io/fx-trade-journal/lp-assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FXトレードログ — 記録画面と、勝率・pips・PFの自動集計">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="リベンジトレードを記録から見つける｜気持ちと時間を残す">
+<meta name="twitter:description" content="負けた直後の取引を、直前の結果・守れたルール・気持ちの記録から抜き出して比べる方法。">
+<meta name="twitter:image" content="https://kainan0880jwr.github.io/fx-trade-journal/lp-assets/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "リベンジトレードを記録から見つける｜気持ちと時間を残す",
+  "description": "負けた直後に計画外で入る「リベンジトレード」を、自分の記録から見つける方法。残す3つの項目（直前の結果・守れたルール・気持ち）、直後の取引だけを抜き出して比べる手順、見直しの頻度を紹介します。",
+  "author": {
+    "@type": "Person",
+    "name": "Daiki Ikebata"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FXトレードログ",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://kainan0880jwr.github.io/fx-trade-journal/lp-assets/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "mainEntityOfPage": "https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html",
+  "image": "https://kainan0880jwr.github.io/fx-trade-journal/lp-assets/og-image.png"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "FXトレードログ",
+      "item": "https://kainan0880jwr.github.io/fx-trade-journal/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "リベンジトレードを見つける",
+      "item": "https://kainan0880jwr.github.io/fx-trade-journal/fx-revenge-trade-guide.html"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "リベンジトレードかどうかは、自分で分かるものではないですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取引の最中は「計画どおり」と感じやすく、あとから記録を見て初めて気づくことが多くあります。決済から次の注文までの時間と、そのときの気持ちを残しておくと、感覚ではなく記録で確かめられます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "気持ちを数字で付けるのは主観的すぎませんか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "主観でかまいません。大事なのは、毎回同じ基準で付けることです。1〜5の自分の目盛りで付け続けると、自分の中での高い・低いの比べには使えます。他人との比較には使いません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "記録を見て、リベンジトレードが多かったらどうすればよいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "この記事は、見つけるところまでを扱います。どう変えるかはご自身で決めることです。まず1つだけ、翌週に試す行動を決め、記録で変わったかを確かめるやり方があります（「FXトレードの振り返り方」）。"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Google tag (gtag.js) - 同意が確定するまで gtag('config', ...) を呼ばず、
+     gtag.js の読み込みもしない（consent.js が同意後に <script> を動的に作る）。
+     これにより「同意しない」場合はCookieなしの計測ピングも含めて一切送信されない。 -->
+<script src="lp-assets/ga-init.js"></script>
+
+<!-- iOS Safari のインストールバナー。未インストールなら「表示」、インストール済みなら「開く」。 -->
+<meta name="apple-itunes-app" content="app-id=6786188634, app-argument=https://kainan0880jwr.github.io/fx-trade-journal/">
+
+<script src="lp-assets/boot.js"></script>
+<link rel="stylesheet" href="lp-assets/style.css">
+</head>
+<body>
+
+<section class="consent-banner" id="consentBanner" aria-label="アクセス解析への同意" hidden>
+  <div class="wrap consent-inner">
+    <p>本サイトでは、アクセス状況を把握するためGoogleアナリティクスを利用しています。詳細は<a href="privacy-policy.html">プライバシーポリシー</a>をご確認ください。</p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-neutral" id="consentDecline">同意しない</button>
+      <button type="button" class="btn btn-neutral" id="consentAccept">同意する</button>
+    </div>
+  </div>
+</section>
+<script src="lp-assets/consent.js"></script>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand brand-link" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
+        <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
+        <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
+        <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
+        <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+      </svg>
+      FXトレードログ
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#features">機能</a></li>
+      <li><a href="index.html#pricing">料金</a></li>
+      <li><a href="index.html#faq">よくある質問</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" data-cta="guide-nav" href="https://apps.apple.com/app/id6786188634?pt=129108253&ct=guide-ja-revenge&mt=8">App Storeで入手</a>
+    </div>
+  </div>
+</header>
+
+<article>
+  <div class="article-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">FXトレードログ</a><span aria-hidden="true">/</span><span aria-current="page">リベンジトレードを見つける</span>
+      </nav>
+      <p class="eyebrow">使い方ガイド</p>
+      <h1>リベンジトレードを記録から見つける<br>気持ちと時間を残す</h1>
+      <p class="article-meta">
+        <span>公開日: 2026年12月14日</span>
+        <span>想定読了時間: 7分</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="article-body">
+    <div class="wrap">
+      <p class="article-note">本記事は、FXの取引記録のつけ方と振り返り方を紹介するものであり、投資助言・売買推奨ではありません。記載の方法が利益や勝率の向上を保証するものではなく、投資判断はご自身の責任で行ってください。記事中の数値はすべて説明のための架空の例です。</p>
+
+      <p>負けた直後に、取り返そうとして計画にない取引をしてしまう。多くの人に心当たりがあるこの行動は、「リベンジトレード」と呼ばれます。取引の最中は計画どおりのつもりでも、あとで見ると直前の負けに引っ張られていた、ということがあります。この記事では、そうした取引を感覚ではなく自分の記録から見つけるために、残しておく3つの項目と、直後の取引だけを抜き出して比べる手順を紹介します。</p>
+
+      <div class="article-toc">
+        <p>目次</p>
+        <ol>
+          <li><a href="#what">リベンジトレードとは</a></li>
+          <li><a href="#log">記録に残す3つの項目</a></li>
+          <li><a href="#find">直後の取引だけを抜き出して比べる</a></li>
+          <li><a href="#after">見つけたあとに、記録でできること</a></li>
+          <li><a href="#pitfalls">よくある失敗</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ol>
+      </div>
+
+      <h2 id="what">リベンジトレードとは</h2>
+      <p>ここでは、直前の取引の負けを取り返すために、自分の計画やルールの外で入る取引を指します。次のような特徴が重なることがよくあります。</p>
+      <ul>
+        <li>負けの決済から、次の注文までの時間が短い。</li>
+        <li>ふだんより、ロットが大きい。または損切りが遠い。</li>
+        <li>エントリーの理由を、あとから思い出せない。</li>
+      </ul>
+      <p>どれも、その場では「チャンスだと思った」と感じやすいため、取引の最中には気づきにくいものです。だからこそ、記録が役に立ちます。</p>
+
+      <h2 id="log">記録に残す3つの項目</h2>
+      <p>特別な項目は要りません。取引ごとに次の3つがそろっていれば、あとで見つけられます。</p>
+      <ol>
+        <li><strong>時刻。</strong>決済した時刻と、次にエントリーした時刻です。この2つの差が、「負けてから何分で入ったか」になります。</li>
+        <li><strong>守れたルール。</strong>自分のルールのうち、その取引で守れたものに印を付けます（ルールの書き方は「<a href="fx-trading-rules-guide.html">FXのトレードルールの作り方</a>」）。</li>
+        <li><strong>そのときの気持ち。</strong>集中度・冷静さ・焦り度などを、自分の目盛り（たとえば1〜5）で付けます。決済したらすぐに付けるのがコツです。週末にまとめて思い出すと、結果に引きずられた付け方になりがちです。</li>
+      </ol>
+      <p>3つとも、1回あたり数秒で付けられる形にしておくと、続きます。</p>
+
+      <h2 id="find">直後の取引だけを抜き出して比べる</h2>
+      <p>数週間分の記録がたまったら、次の手順で見ます。</p>
+      <ol>
+        <li>直前の取引が負けだった取引だけを抜き出す。</li>
+        <li>そのうち、決済から次の注文までが、自分で決めた時間（例：___分）以内のものに印を付ける。</li>
+        <li>印を付けた取引と、それ以外の取引で、守れたルールの数・気持ちの点数・結果を並べて比べる。</li>
+      </ol>
+      <p>1か月30回の取引の架空の例です。</p>
+      <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr><th scope="col"></th><th scope="col">負けの直後（___分以内）</th><th scope="col">それ以外</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">取引数</th><td>6</td><td>24</td></tr>
+            <tr><th scope="row">ルールをすべて守った</th><td>1</td><td>19</td></tr>
+            <tr><th scope="row">焦り度の平均（1〜5）</th><td>4.2</td><td>2.1</td></tr>
+            <tr><th scope="row">合計</th><td>−58 pips</td><td>＋51 pips</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>この例では、月の合計−7 pipsの中に、2つの話が隠れています。負けの直後の取引は、ルールを守れた割合が低く、焦り度が高く、合計がマイナスでした。ご自身の記録では、まったく違う形になるかもしれません。件数が少ないうちは、この比べ方は証拠ではなく、「自分の場合はどうなのか」を考えるきっかけとして扱います。</p>
+
+      <h2 id="after">見つけたあとに、記録でできること</h2>
+      <p>どう変えるかは、ご自身で決めることです。記録の側でできるのは、変えたかどうかを確かめることです。</p>
+      <ul>
+        <li>ルールとして書き足してみる。たとえば「損切りの決済から___分は、新しい注文を入れない」のように、確かめられる形で、数字は自分で決めます。</li>
+        <li>翌週の「変えること」を1つだけにする。同時にいくつも変えると、何が効いたのか分かりません。</li>
+        <li>数週間後に、同じ抜き出しをもう一度して、記録の上で変わったかを見る。</li>
+      </ul>
+      <p>振り返りの全体の手順は「<a href="fx-weekly-trade-review-guide.html">FXトレードの振り返り方</a>」にまとめています。</p>
+
+      <h2 id="pitfalls">よくある失敗</h2>
+      <h3>負けた取引だけを見る</h3>
+      <p>直後の取引の中には、勝った取引もあります。勝ったからよい、ではなく、同じ基準で印を付けて並べます。</p>
+      <h3>気持ちを、結果を見てから付ける</h3>
+      <p>勝ったあとに「冷静だった」、負けたあとに「焦っていた」と付けると、気持ちの記録が結果をなぞるだけになります。決済の直後に付けます。</p>
+      <h3>自分を責める道具にする</h3>
+      <p>記録は、どんなときに計画から外れやすいかを知るためのものです。見つかった取引の数を、そのまま自己評価にしないようにします。</p>
+
+      <div class="article-callout">
+        <h3>集中度・冷静さ・焦り度を、取引ごとに</h3>
+        <p>「FXトレードログ」は、記録した取引から月次の勝率・pips・プロフィットファクターを自動集計するFXトレード日記アプリです（月次の集計は無料版から利用可能）。取引ごとに、集中度・冷静さ・焦り度（いずれも任意）と、守れたルールの印を残せます（無料版から利用可能。気持ちごとの勝率の比較はPRO）。MT4/MT5の取引履歴（レポート・CSV）の取り込みにも対応しています（<a href="fx-mt4-mt5-import-guide.html">取り込みの手順</a>）。記録は端末の中に暗号化して保存し、会員登録は不要です。</p>
+        <a class="btn btn-primary" data-cta="guide-body" href="https://apps.apple.com/app/id6786188634?pt=129108253&ct=guide-ja-revenge&mt=8">App Storeで無料ダウンロード</a>
+      </div>
+
+      <h2 id="related">関連記事</h2>
+      <ul>
+        <li><a href="fx-trading-rules-guide.html">FXのトレードルールの作り方</a> — 守れたかを確かめられるルールの書き方。</li>
+        <li><a href="fx-weekly-trade-review-guide.html">FXトレードの振り返り方</a> — 毎週の振り返りで、変えることを1つ決める方法。</li>
+        <li><a href="fx-trade-journal-guide.html">FXトレード日記の書き方</a> — 取引ごとに記録しておく項目。</li>
+      </ul>
+
+      <h2 id="faq">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>リベンジトレードかどうかは、自分で分かるものではないですか？</summary>
+          <div class="faq-a">取引の最中は「計画どおり」と感じやすく、あとから記録を見て初めて気づくことが多くあります。決済から次の注文までの時間と、そのときの気持ちを残しておくと、感覚ではなく記録で確かめられます。</div>
+        </details>
+        <details class="faq-item">
+          <summary>気持ちを数字で付けるのは主観的すぎませんか？</summary>
+          <div class="faq-a">主観でかまいません。大事なのは、毎回同じ基準で付けることです。1〜5の自分の目盛りで付け続けると、自分の中での高い・低いの比べには使えます。他人との比較には使いません。</div>
+        </details>
+        <details class="faq-item">
+          <summary>記録を見て、リベンジトレードが多かったらどうすればよいですか？</summary>
+          <div class="faq-a">この記事は、見つけるところまでを扱います。どう変えるかはご自身で決めることです。まず1つだけ、翌週に試す行動を決め、記録で変わったかを確かめるやり方があります（「FXトレードの振り返り方」）。</div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div class="article-cta-final">
+    <div class="wrap">
+      <h2>気持ちと時間を、取引ごとに残しましょう。</h2>
+      <p>「FXトレードログ」なら、取引ごとの気持ちと守れたルールを記録でき、記録した取引から月次の集計が自動で出ます。</p>
+      <a class="btn btn-primary" data-cta="guide-final" href="https://apps.apple.com/app/id6786188634?pt=129108253&ct=guide-ja-revenge&mt=8">App Storeで無料ダウンロード</a>
+    </div>
+  </div>
+</article>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="6.4" y="12" width="1.2" height="6" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="4" y="17" width="6" height="10" rx="1.5" fill="var(--profit-large)"/>
+            <rect x="15.4" y="6.5" width="1.2" height="5" rx="0.6" fill="var(--loss-large)"/>
+            <rect x="13" y="11" width="6" height="16" rx="1.5" fill="var(--loss-large)"/>
+            <rect x="24.4" y="1" width="1.2" height="4" rx="0.6" fill="var(--profit-large)"/>
+            <rect x="22" y="4" width="6" height="23" rx="1.5" fill="var(--profit-large)"/>
+          </svg>
+          FXトレードログ
+        </div>
+        <p class="foot-tag">スマホ・タブレットで完結するFXトレード日記。記録して、分析して、次の判断へ。</p>
+      </div>
+      <div class="foot-col">
+        <h4>プロダクト</h4>
+        <ul>
+          <li><a href="index.html#features">機能</a></li>
+          <li><a href="index.html#pricing">料金</a></li>
+          <li><a href="index.html#faq">よくある質問</a></li>
+          <li><a href="fx-trade-journal-guide.html">使い方ガイド</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>サポート・法的情報</h4>
+        <ul>
+          <li><a href="support.html">お問い合わせ</a></li>
+          <li><a href="#" id="consentReset">アクセス解析の設定</a></li>
+          <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+          <li><a href="terms.html">利用規約</a></li>
+          <li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      本アプリの分析機能は投資助言・特定の金融商品の勧誘を目的とするものではありません。投資に関する最終判断はご自身の責任で行ってください。<br>
+      過去の記録・成績は将来の成果を保証するものではありません。<br>
+      © 2026 Daiki Ikebata
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
