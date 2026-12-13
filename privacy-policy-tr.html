@@ -92,6 +92,7 @@
   <p>Uygulama, işlem kayıtlarınıza grafik görüntüleri ekleyebilmeniz için cihazınızın fotoğraf kitaplığına erişim talep eder.
      Seçilen görüntüler Uygulamanın kendi depolama alanına kopyalanır. Uygulama tüm kitaplığınızı taramaz
      veya seçtiğiniz görüntüler dışında herhangi bir görüntüye erişmez. Paylaşım kartını Fotoğraflar'a kaydettiğinizde Uygulama yalnızca kitaplığa ekleme iznini kullanır (kitaplığın içeriğini okumaz).</p>
+  <p>Sürüm 1.4.2'den itibaren diğer uygulamaların paylaş menüsünden görsel alabilir (ücretsiz planda 1, PRO ile 3'e kadar) ve bunları bir işlemin grafik görseli olarak kullanabilirsiniz. Alınan görseller hemen uygulamanın kendi klasörüne kopyalanır ve aktarım yerindeki asılları silinir (kalanlar uygulama bir sonraki açılışta silinir). Aracı kurum uygulamalarının ekran görüntülerinde adınız veya hesap numaranız görünebilir; gerekirse önce kırpın. Alınan görseller asla dışarı gönderilmez.</p>
 
   <h2>5. İşlem Geçmişi Dosyası Erişimi (MT4/MT5 CSV ve HTML Rapor İçe Aktarma)</h2>
   <p>Uygulama, MT4 veya MT5 işlem geçmişi dosyalarını (CSV dosyaları ve HTML raporları) içe aktarmak için seçtiğiniz dosyalara erişim talep eder.
@@ -105,11 +106,13 @@
      Bildirim içeriği tamamen cihazınızda oluşturulur.</p>
   <p>"Haftalık özet" bildirimini açarsanız, işlem kaydettiğiniz haftalarda cumartesi sabahı bir bildirim gönderilir (sürüm 1.3.8 ve sonrası). Bildirim, sonuçlarınıza ait rakam içermez.</p>
   <p>Otomatik yenilemesi açık bir ücretsiz deneme sürecindeyseniz ve bildirimlere izin verdiyseniz, deneme bitmeden 2 gün önce bitiş tarihini ve iptal yöntemini bildiren bir bildirim bir kez gönderilir (sürüm 1.3.9 ve sonrası). Bitiş tarihi, satın alma durumunuzdan (RevenueCat) cihazınızda hesaplanır. Bildirim cihazınızda planlanır ve oluşturulur, dışarıya hiçbir şey gönderilmez ve fiyat içermez.</p>
+  <p>Kapatılmamış işlem hatırlatmasını açarsanız, açık olarak kaydedilen bir işlem seçtiğiniz süreden sonra hâlâ açıksa bir kez bildirim gönderilir (varsayılan olarak kapalı). Bildirim parite veya tutar içermez, cihazda planlanır ve oluşturulur; dışarıya hiçbir şey gönderilmez.</p>
 
   <h2>7. Veri Yönetimi</h2>
   <p>Tüm işlem kayıtları ve ayarlar cihazınızdaki yerel bir SQLite veritabanında saklanır.
      Uygulamayı kaldırmak tüm bu verileri cihazınızdan siler (iOS'ta iCloud Yedekleme açıksa, önceki yedeklerde kalabilir).
      Yedekleme için bir CSV dosyası dışa aktarabilir veya kayıtlarınızı, ayarlarınızı ve grafik görsellerinizi içeren bir yedek dosyası oluşturabilirsiniz. Nereye kaydedileceğini veya gönderileceğini siz seçersiniz. Yedek dosyaları kendi belirlediğiniz bir şifreyle şifrelenebilir (şifre ne cihazda ne de bizde saklanır; unutulursa kurtarılamaz). Şifresiz oluşturulan dosyalar (JSON biçiminde) ve CSV dosyaları şifrelenmez; bu nedenle nerede sakladığınıza dikkat edin.</p>
+  <p>Ancak ana ekran veya kilit ekranı widget'larını kullanırsanız, widget'ın gösterdiği içerik (aylık sonuçlar ve bugünün kuralları gibi) cihazda widget ile paylaşılan bir alanda saklanır. Bu alan şifreli veritabanının dışındadır ve asla dışarı gönderilmez. Uygulama kilidi açıkken widget, ayarlarınıza göre gerçek içeriği göstermez.</p>
   <p>iOS'ta iCloud Yedekleme açıksa, işlem kayıtlarınızı tutan veritabanı ve bunun şifresini çözmek için kullanılan şifreleme anahtarı Apple'ın iCloud yedeklemesine dahil edilir; böylece telefon değiştirdiğinizde verileriniz yeni cihaza aktarılır. Yedek Apple tarafından saklanır ve şifrelenir; içeriğine biz erişemeyiz. iCloud Yedekleme kapalıysa hiçbir şey dahil edilmez. Android'de uygulama verileri işletim sisteminin yedeklemesinin dışında tutulur, bu nedenle cihaz değiştirdiğinizde veya uygulamayı yeniden kurduğunuzda aktarılmaz. Her iki durumda da kayıtlarınızı korumanın en güvenilir yolu uygulama içindeki yedekleme özelliğini kullanmaktır.</p>
   <p>Saklama süresi: Cihazınızdaki işlem kayıtları, grafik görselleri ve ayarlar, siz silene veya uygulamayı kaldırana kadar saklanır. Belirli bir sürenin sonunda kendiliğinden silmeyiz ve bir kopyasını tutmayız. 3. bölümde belirtilen verilerden çökme raporları ve kullanım olayları yalnızca sorunların giderilmesi için gereken süre boyunca, en fazla 90 gün saklanır. Satın alma ve faturalandırma bilgileri, her sağlayıcının kendi koşullarına göre, satın alımların geri yüklenmesi ve muhasebe kayıt yükümlülükleri için gereken süre boyunca saklanır. Test katılımı için alınan e-posta adresleri, Bölüm 9'da belirtildiği gibi gruptan ayrılmanızdan veya testin bitiminden sonra gecikmeden, silme talebinde ise kural olarak talepten itibaren 2 iş günü içinde silinir.</p>
   <p>iCloud için Gelişmiş Veri Koruma'yı açarsanız yedeğiniz, Apple'ın bile çözemeyeceği uçtan uca şifrelemeyle korunur. Yedeğin içeriğini daha güçlü korumak isterseniz cihaz ayarlarından açmayı değerlendirin.</p>
@@ -137,6 +140,7 @@
 
   <h2>11. Çocukların Gizliliği</h2>
   <p>Uygulama 18 yaşın altındaki kişilere yönelik değildir (Kullanım Koşulları Madde 2) ve 18 yaşın altındaki kişilerden bilerek kişisel bilgi toplamıyoruz. 18 yaşın altındaki birinin bize kişisel bilgi verdiğine inanıyorsanız lütfen bizimle iletişime geçin; bu bilgileri derhal sileceğiz.</p>
+  <p>Sürüm 1.4.2'den itibaren, yasanın gerektirdiği bölgelerde Uygulama açılışta işletim sistemine (iOS'ta Declared Age Range, Google Play'de Age Signals) yalnızca 18 yaşında veya daha büyük olup olmadığınızı sorar. Bunu paylaşıp paylaşmayacağınızı cihazınızın ekranında siz seçersiniz. 18 yaş altı bir aralık dönerse PRO satın alma ekranı gösterilmez ve günlüğü eskisi gibi kullanmaya devam edebilirsiniz. Alınan aralık yalnızca Uygulama çalışırken bellekte tutulur; asla kaydedilmez veya dışarıya gönderilmez.</p>
 
   <h2>12. Kişisel Verilerle İlgili Talepler</h2>
   <p>Sahip olduğumuz herhangi bir kişisel verinin (beta test sırasında toplanan bir e-posta adresi gibi) açıklanması, düzeltilmesi, eklenmesi,

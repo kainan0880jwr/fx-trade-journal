@@ -92,6 +92,7 @@
   <p>Ứng dụng yêu cầu quyền truy cập vào thư viện ảnh trên thiết bị của bạn để bạn có thể đính kèm ảnh biểu đồ vào
      bản ghi giao dịch của mình. Ảnh được chọn sẽ được sao chép vào bộ nhớ riêng của Ứng dụng. Ứng dụng không quét
      toàn bộ thư viện của bạn hoặc truy cập bất kỳ ảnh nào khác ngoài những ảnh bạn chọn. Khi bạn lưu thẻ chia sẻ vào Ảnh, Ứng dụng chỉ dùng quyền thêm vào thư viện ảnh (không đọc nội dung thư viện).</p>
+  <p>Từ phiên bản 1.4.2, bạn có thể nhận ảnh từ menu Chia sẻ của ứng dụng khác (gói miễn phí 1 ảnh, PRO tối đa 3 ảnh) và dùng làm ảnh biểu đồ cho giao dịch. Ảnh nhận được sẽ được sao chép ngay vào thư mục riêng của ứng dụng, và ảnh gốc ở nơi trung chuyển bị xóa (phần còn sót sẽ bị xóa ở lần mở ứng dụng tiếp theo). Ảnh chụp màn hình ứng dụng môi giới có thể hiện tên hoặc số tài khoản của bạn, hãy cắt bớt trước nếu cần. Ảnh nhận được không bao giờ được gửi ra ngoài.</p>
 
   <h2>5. Truy Cập File Lịch Sử Giao Dịch (Nhập Báo Cáo CSV và HTML MT4/MT5)</h2>
   <p>Ứng dụng yêu cầu quyền truy cập vào các file bạn chọn để nhập file lịch sử giao dịch MT4 hoặc MT5 (file CSV và báo cáo HTML).
@@ -105,11 +106,13 @@
      Nội dung thông báo được tạo hoàn toàn trên thiết bị của bạn.</p>
   <p>Nếu bạn bật thông báo "Tóm tắt tuần", một thông báo sẽ được gửi vào sáng thứ Bảy trong những tuần bạn có ghi chép giao dịch (phiên bản 1.3.8 trở lên). Thông báo không chứa số liệu kết quả của bạn.</p>
   <p>Nếu bạn đang dùng thử miễn phí có bật tự động gia hạn và đã cho phép thông báo, một thông báo cho biết ngày kết thúc và cách hủy sẽ được gửi một lần, 2 ngày trước khi thời gian dùng thử kết thúc (phiên bản 1.3.9 trở lên). Ngày kết thúc được tính trên thiết bị của bạn từ trạng thái mua hàng (RevenueCat). Thông báo được lên lịch và tạo trên thiết bị của bạn, không gửi gì ra bên ngoài và không chứa giá.</p>
+  <p>Nếu bạn bật nhắc giao dịch chưa đóng, một thông báo được gửi một lần khi giao dịch lưu ở trạng thái đang mở vẫn còn mở sau khoảng thời gian đã chọn (mặc định tắt). Thông báo không chứa cặp tiền hay số tiền, được lên lịch và tạo trên thiết bị, và không gửi gì ra ngoài.</p>
 
   <h2>7. Quản Lý Dữ Liệu</h2>
   <p>Tất cả bản ghi giao dịch và cài đặt được lưu trong cơ sở dữ liệu SQLite cục bộ trên thiết bị của bạn.
      Gỡ cài đặt Ứng dụng sẽ xóa tất cả dữ liệu này khỏi thiết bị của bạn (nếu Sao lưu iCloud đã bật trên iOS, các bản sao lưu trước đó vẫn có thể chứa dữ liệu này).
      Để sao lưu, bạn có thể xuất tệp CSV hoặc tạo tệp sao lưu chứa bản ghi, cài đặt và hình ảnh biểu đồ của mình. Bạn tự chọn nơi lưu hoặc nơi gửi. Tệp sao lưu có thể được mã hóa bằng mật khẩu do bạn đặt (mật khẩu không được lưu trên thiết bị hay bởi chúng tôi, và không thể khôi phục nếu quên). Tệp tạo không có mật khẩu (định dạng JSON) và tệp CSV không được mã hóa, vì vậy hãy lưu ý nơi bạn cất giữ chúng.</p>
+  <p>Tuy nhiên, nếu bạn dùng tiện ích ở màn hình chính hoặc màn hình khóa, nội dung tiện ích hiển thị (như kết quả tháng và quy tắc hôm nay) được lưu ở một vùng trên thiết bị dùng chung với tiện ích. Vùng này nằm ngoài cơ sở dữ liệu đã mã hóa và không bao giờ được gửi ra ngoài. Khi khóa ứng dụng đang bật, tiện ích không hiển thị nội dung thật, tùy theo cài đặt của bạn.</p>
   <p>Nếu bạn bật Sao lưu iCloud trên iOS, cơ sở dữ liệu chứa nhật ký giao dịch và khóa mã hóa dùng để giải mã nó sẽ nằm trong bản sao lưu iCloud của Apple, nhờ đó dữ liệu được chuyển sang máy mới khi bạn đổi thiết bị. Bản sao lưu do Apple lưu trữ và mã hóa; chúng tôi không thể truy cập nội dung của nó. Nếu bạn tắt Sao lưu iCloud thì không có gì được đưa vào. Trên Android, dữ liệu của ứng dụng được loại khỏi bản sao lưu của hệ điều hành nên sẽ không được chuyển sang khi bạn đổi máy hoặc cài đặt lại. Trong cả hai trường hợp, dùng tính năng sao lưu có sẵn trong ứng dụng là cách đáng tin cậy nhất để giữ an toàn cho dữ liệu của bạn.</p>
   <p>Thời hạn lưu giữ: nhật ký giao dịch, ảnh biểu đồ và thiết lập trên thiết bị của bạn được giữ cho đến khi bạn xóa chúng hoặc gỡ ứng dụng. Chúng tôi không tự động xóa sau một thời hạn nào và không giữ bản sao. Trong số dữ liệu nêu ở mục 3, báo cáo sự cố và sự kiện sử dụng chỉ được giữ trong thời gian cần thiết để khắc phục lỗi, tối đa 90 ngày. Thông tin mua hàng và thanh toán được giữ theo điều khoản của từng nhà cung cấp, trong thời gian cần thiết để khôi phục giao dịch mua và đáp ứng nghĩa vụ lưu trữ kế toán. Địa chỉ email thu thập cho việc thử nghiệm sẽ bị xóa ngay sau khi bạn rời nhóm hoặc khi thử nghiệm kết thúc, như nêu tại Mục 9, và về nguyên tắc trong vòng 2 ngày làm việc kể từ khi có yêu cầu xóa.</p>
   <p>Nếu bạn bật Bảo vệ Dữ liệu Nâng cao cho iCloud, bản sao lưu sẽ được bảo vệ bằng mã hóa đầu cuối mà ngay cả Apple cũng không thể giải mã. Hãy cân nhắc bật tính năng này trong cài đặt thiết bị nếu muốn bảo vệ mạnh hơn nội dung của bản sao lưu.</p>
@@ -137,6 +140,7 @@
 
   <h2>11. Quyền Riêng Tư Của Trẻ Em</h2>
   <p>Ứng dụng không hướng đến người dưới 18 tuổi (xem Điều 2 của Điều Khoản Sử Dụng), và chúng tôi không cố ý thu thập thông tin cá nhân từ người dưới 18 tuổi. Nếu bạn tin rằng một người dưới 18 tuổi đã cung cấp cho chúng tôi thông tin cá nhân, vui lòng liên hệ với chúng tôi và chúng tôi sẽ xóa thông tin đó ngay.</p>
+  <p>Từ phiên bản 1.4.2, tại các khu vực mà pháp luật yêu cầu, khi khởi động Ứng dụng chỉ hỏi hệ điều hành (Declared Age Range trên iOS, Age Signals trên Google Play) xem bạn có từ 18 tuổi trở lên hay không. Bạn tự chọn có chia sẻ hay không trên màn hình thiết bị. Nếu nhận được nhóm tuổi dưới 18, màn hình mua PRO sẽ không hiển thị và bạn vẫn có thể dùng nhật ký như trước. Nhóm tuổi nhận được chỉ được giữ trong bộ nhớ khi Ứng dụng đang chạy và không bao giờ được lưu hay gửi ra bên ngoài.</p>
 
   <h2>12. Yêu Cầu Liên Quan Đến Dữ Liệu Cá Nhân</h2>
   <p>Đối với các yêu cầu tiết lộ, chỉnh sửa, bổ sung, xóa, hoặc ngừng sử dụng/chia sẻ bất kỳ dữ liệu cá nhân nào chúng tôi lưu giữ
