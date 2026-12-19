@@ -6,9 +6,9 @@
 // このクラスと下の Android の判定は、LP とガイド記事の両方が使う。CSPの都合でインラインスクリプトは使えない。
 document.documentElement.classList.add('js');
 
-// Android 版はクローズドテスト中のため、Android の端末にだけテスター募集の案内を出す
+// Android 版は Google Play で公開中（2026-12-19 までクローズドテスト）。Android の端末にだけ案内の枠を出す
 // （.android-notice。CSS 側で html.android のときだけ表示する）。
-// 募集の投稿は `#android` 付きのリンクで来るので、そのときは端末に関係なく出す。
+// `#android` 付きのリンクで来たときは、端末に関係なく出す。
 // 以前は iPhone や PC で投稿のリンクを開くと、何の案内も無い LP に着地していた（2026-10-05）。
 if (/Android/i.test(navigator.userAgent) || location.hash === '#android') document.documentElement.classList.add('android');
 // 主ボタンの差し替えは「Android の端末」のときだけ（.android-device）。#android で開いた iPhone・PC の人から
