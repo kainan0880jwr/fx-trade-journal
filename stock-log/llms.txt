@@ -27,7 +27,7 @@
 
 ## Pricing
 - Free (¥0): Record trades, dividends, benefits and splits / Holdings, average cost and realized gains / App lock and encrypted backup / Export your records as CSV / Calendar and record search
-- Stock Trade Diary PRO: ¥500/ month, ¥3,980/ year (Price in Japan, tax incl.): Import your broker's CSV / Summaries by reason, tag and mood, plus monthly summaries / Set your own trading rules and review whether you kept them / A one-page monthly review and a comparison with the previous year / Split realized P/L on foreign stocks into price and exchange-rate parts, and compare with your broker's annual trade report / Export your yearly review as CSV or PDF, save import formats, and show this year's totals on a home screen widget
+- Stock Trade Diary PRO: ¥500/ month, ¥3,980/ year (Price in Japan, tax incl.): Import your broker's CSV / Summaries by reason, tag and mood, plus monthly summaries / Set your own trading rules and review whether you kept them / A one-page monthly review, a comparison with the previous year, and dividends as a share of cost / Split realized P/L on foreign stocks into price and exchange-rate parts, and compare with your broker's annual trade report / Export your yearly review as CSV or PDF, save import formats, and show this year's totals on a home screen widget
 - Prices are tax-included prices on the Japanese App Store (Google Play is planned at the same price at launch). The price in your currency is shown in the store.
 - A free trial, if you are eligible, is shown on the purchase screen.
 
@@ -85,7 +85,7 @@
 
 ## 料金
 - 無料 (0円): 売買・配当・株主優待・分割の記録 / 保有株・取得単価・確定損益の計算 / アプリロックと暗号化バックアップ / 記録の CSV 書き出し / カレンダーと記録の検索
-- 株トレードログ PRO: 500円/月, 3,980円/年 (税込み): 証券会社の CSV の取り込み / 理由・タグ・気持ちごとの集計と、月ごとのまとめ / 自分の売買ルールを登録し、守れたかを振り返り / 月のふりかえり（1か月を1ページに）と、前の年との比較 / 外国株の確定損益を株価の分と為替の分に分けて表示、年間取引報告書の額との突き合わせ / 年の振り返りを CSV・PDF で書き出し、取り込みの形式を保存、ホーム画面のウィジェットに今年の合計を表示
+- 株トレードログ PRO: 500円/月, 3,980円/年 (税込み): 証券会社の CSV の取り込み / 理由・タグ・気持ちごとの集計と、月ごとのまとめ / 自分の売買ルールを登録し、守れたかを振り返り / 月のふりかえり（1か月を1ページに）、前の年との比較、取得額に対する配当の割合 / 外国株の確定損益を株価の分と為替の分に分けて表示、年間取引報告書の額との突き合わせ / 年の振り返りを CSV・PDF で書き出し、取り込みの形式を保存、ホーム画面のウィジェットに今年の合計を表示
 - 価格は日本の App Store での税込み価格です（Google Play は公開時に同額の予定）。
 - 無料体験は、対象の方に購入画面で表示されます。
 
