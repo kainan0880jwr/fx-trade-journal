@@ -57,7 +57,7 @@
 - **Which devices and languages are supported?** Stock Trade Diary is an app for iPhone and Android. It can be shown in 11 languages: Japanese, English, German, French, Spanish, Italian, Portuguese, Indonesian, Turkish, Hindi and Vietnamese.
 
 ## Availability
-- Coming soon to the App Store and Google Play
+- App Store: https://apps.apple.com/app/id6835119743
 - iPhone and Android. The app can be shown in 11 languages: 日本語, English, Deutsch, Français, Español, Italiano, Português, Bahasa Indonesia, Türkçe, हिन्दी, Tiếng Việt.
 
 ## Legal
@@ -115,7 +115,7 @@
 - **どの端末・言語で使えますか？** iPhone と Android 向けのアプリです。日本語・英語・ドイツ語・フランス語・スペイン語・イタリア語・ポルトガル語・インドネシア語・トルコ語・ヒンディー語・ベトナム語の11言語で表示できます。
 
 ## 入手
-- App Store・Google Play で近日公開
+- App Store: https://apps.apple.com/app/id6835119743
 - iPhone・Android 向け。表示は11言語（日本語、English、Deutsch、Français、Español、Italiano、Português、Bahasa Indonesia、Türkçe、हिन्दी、Tiếng Việt）。
 
 ## 規約
