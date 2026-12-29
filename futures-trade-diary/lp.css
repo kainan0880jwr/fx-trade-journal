@@ -23,6 +23,9 @@ body{margin:0;background:var(--bg);color:var(--text);line-height:1.75;overflow-x
 html[lang="en"] body{font-feature-settings:normal;line-height:1.65}
 h1,h2,h3{text-wrap:balance;margin:0}
 p,li{text-wrap:pretty}
+html[lang="ja"] :is(h1,h2,h3,.sec-lead){word-break:auto-phrase}
+h1 .line{display:inline-block}
+.center-head .sec-lead,.final .sec-lead{text-wrap:balance}
 a{color:inherit}
 img{max-width:100%;height:auto}
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
@@ -35,10 +38,10 @@ img{max-width:100%;height:auto}
 .top{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);
   background:color-mix(in srgb,var(--bg) 76%,transparent);border-bottom:1px solid color-mix(in srgb,var(--border) 70%,transparent)}
 .top-in{display:flex;align-items:center;gap:20px;height:62px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;letter-spacing:.01em}
+.brand{display:flex;min-height:44px;align-items:center;gap:10px;font-weight:800;text-decoration:none;letter-spacing:.01em}
 .mark{width:32px;height:32px;border-radius:8px;box-shadow:0 0 0 1px rgba(148,163,184,.35)}
 .top nav{display:flex;gap:24px;margin-left:auto;font-size:.92rem}
-.top nav a{text-decoration:none;color:var(--text2);transition:color .15s}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--text2);transition:color .15s}
 .top nav a:hover{color:var(--text)}
 .lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:999px;font-size:.85rem;text-decoration:none;color:var(--text2)}
 .lang a:hover{color:var(--text);background:var(--surface2)}
@@ -61,7 +64,7 @@ html[lang="en"] h1{line-height:1.1}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
 .store{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:16px;font-weight:700;text-decoration:none;background:var(--text);color:var(--bg)}
 .store:hover{opacity:.88}
-.soon{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 18px;font-weight:600}
+.soon{display:flex;align-items:center;gap:12px;margin:-10px 0 24px;padding-left:6px;font-size:.88rem;color:var(--text2)}
 .soon::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent2) 30%,transparent)}
 .ghost{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:16px;border:1px solid var(--border);text-decoration:none;font-weight:600;background:var(--surface)}
 .ghost:hover{background:var(--surface2)}
@@ -80,6 +83,35 @@ figcaption{font-size:.78rem;color:var(--text2);text-align:center;margin-top:20px
 .hero-visual{margin:0}
 @media (max-width:900px){.hero-in{grid-template-columns:1fr}.device.back{right:4%}}
 @media (max-width:520px){.device.back{display:none}}
+/* 最初の画面は、実画面の上の部分（余白の多い下側は切る） */
+.stage .device img{aspect-ratio:800/1180;object-fit:cover;object-position:top}
+
+/* 行動のボタン（上の帯・最後の章・スマートフォンの下の帯） */
+.top-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--text);color:var(--bg);font-size:.86rem;font-weight:700;text-decoration:none}
+.final{text-align:center}
+.final .sec-lead{color:var(--night-text2);margin:14px auto 28px}
+.sec.final .store{background:#E6EAF6;color:#080B14}
+.final .soon{justify-content:center;margin:18px 0 0;padding:0;color:var(--night-text2)}
+.dock{display:none}
+@media (max-width:760px){
+  .top-cta{display:none}
+  .cta-row>a{flex:1 1 100%;justify-content:center}
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .dock{display:flex;position:fixed;inset:auto 0 0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--border)}
+  .dock .store{flex:1;justify-content:center}
+  @supports (animation-timeline:scroll()){
+    .dock{animation:dock linear both;animation-timeline:scroll(root);animation-range:300px 460px}
+    @keyframes dock{from{transform:translateY(100%);visibility:hidden}to{transform:none;visibility:visible}}
+  }
+}
+
+/* 記録の手間 */
+.pains{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pains li{min-width:0;padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow)}
+.pains h3{font-size:1.08rem;line-height:1.5}
+.pains p{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--border);color:var(--text2)}
+@media (max-width:860px){.pains{grid-template-columns:1fr}}
 
 /* 章 */
 .sec{padding:clamp(64px,9vw,104px) 0}
@@ -186,4 +218,4 @@ a.fam:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--acce
   }
 }
 @media (prefers-reduced-motion:reduce){.card,.fam{transition:none}.card:hover,a.fam:hover{transform:none}}
-@media print{.top,.hero-bg{display:none}.sec{padding:24px 0}}
+@media print{.top,.hero-bg,.dock{display:none}.sec{padding:24px 0}}
