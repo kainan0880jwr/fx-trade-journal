@@ -128,6 +128,18 @@ h3{font-size:1.15rem;}
   .nav-row > nav{grid-area:links;}
   .nav-row > .lang-menu{grid-area:lang; justify-self:end;}
 }
+/* 「よくある質問」が切れないように、スマホ幅ではガイドを上のメニューから外す（フッターに同じリンクがある。2026-12-29） */
+/* グリッドだと2段目のリンクが上の段のボタンの幅だけ削られる（残り約200px）。スマホ幅では折り返しの flex にする */
+@media (max-width:599px){
+  .nav-row{display:flex;}
+  .nav-row > .brand{flex:1 1 0;}
+  .nav-row > .nav-cta{order:1;}
+  .nav-row > nav{order:2; flex:0 0 calc(100% - 4rem);}
+  .nav-row > .lang-menu{order:3; margin-left:auto;}
+  .nav-guide{display:none;}
+  .nav-links{gap:.75rem; padding-right:1rem; -webkit-mask-image:linear-gradient(90deg,#000 93%,transparent); mask-image:linear-gradient(90deg,#000 93%,transparent);}
+  .nav-links a{font-size:.88rem;}
+}
 @media (min-width:900px){
   .nav-row{flex-wrap:nowrap;}
   .nav-row > nav{order:0; flex:0 1 auto; margin-left:auto;}
